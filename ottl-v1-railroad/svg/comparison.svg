@@ -1,0 +1,53 @@
+<svg class="railroad-diagram" height="62" viewBox="0 0 446.5 62" width="446.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M396.5 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M112.5 31h0" />
+<rect height="22" width="62.5" x="50" y="20" />
+<a xlink:href="value.svg"><text x="81.25" y="35">value</text>
+</a>
+</g>
+<path d="M112.5 31h10" />
+<path d="M122.5 31h10" />
+<g class="non-terminal">
+<path d="M132.5 31h0" />
+<path d="M314 31h0" />
+<rect height="22" width="181.5" x="132.5" y="20" />
+<a xlink:href="comparison-operator.svg"><text x="223.25" y="35">comparison-operator</text>
+</a>
+</g>
+<path d="M314 31h10" />
+<path d="M324 31h10" />
+<g class="non-terminal">
+<path d="M334 31h0" />
+<path d="M396.5 31h0" />
+<rect height="22" width="62.5" x="334" y="20" />
+<a xlink:href="value.svg"><text x="365.25" y="35">value</text>
+</a>
+</g>
+</g>
+<path d="M396.5 31h10" />
+<path class="end" d="M 406.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+<style>/* <![CDATA[ */
+
+svg.railroad-diagram { background: #ffffff; }
+svg.railroad-diagram path { stroke: #35465c; stroke-width: 2; fill: none; }
+svg.railroad-diagram text { font: 14px monospace; text-anchor: middle; white-space: pre; fill: #182e48; }
+svg.railroad-diagram rect { stroke: #436486; stroke-width: 1.5; fill: #e6effb; }
+svg.railroad-diagram .terminal rect { fill: #dff3e5; stroke: #407d5a; }
+svg.railroad-diagram a text { fill: #125cad; }
+svg.railroad-diagram a:hover text { text-decoration: underline; }
+svg.railroad-diagram text.comment { font: italic 12px monospace; }
+svg.railroad-diagram rect.group-box { fill: none; stroke-dasharray: 5 4; }
+
+/* ]]> */
+</style>
+</svg>

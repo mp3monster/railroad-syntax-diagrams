@@ -1,0 +1,54 @@
+<svg class="railroad-diagram" height="82" viewBox="0 0 453.5 82" width="453.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M403.5 31h0" />
+<g class="choice">
+<path d="M50 31h0" />
+<path d="M246 31h0" />
+<path d="M50 31h20" />
+<g class="skip">
+<path d="M70 31h156" />
+</g>
+<path d="M226 31h20" />
+<path d="M50 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M70 51h0" />
+<path d="M226 51h0" />
+<rect height="22" width="156" x="70" y="40" />
+<a xlink:href="add-sub-operator.svg"><text x="148" y="55">add-sub-operator</text>
+</a>
+</g>
+<path d="M226 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M246 31h10" />
+<g class="non-terminal">
+<path d="M256 31h0" />
+<path d="M403.5 31h0" />
+<rect height="22" width="147.5" x="256" y="20" />
+<a xlink:href="unsigned-number.svg"><text x="329.75" y="35">unsigned-number</text>
+</a>
+</g>
+</g>
+<path d="M403.5 31h10" />
+<path class="end" d="M 413.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+<style>/* <![CDATA[ */
+
+svg.railroad-diagram { background: #ffffff; }
+svg.railroad-diagram path { stroke: #35465c; stroke-width: 2; fill: none; }
+svg.railroad-diagram text { font: 14px monospace; text-anchor: middle; white-space: pre; fill: #182e48; }
+svg.railroad-diagram rect { stroke: #436486; stroke-width: 1.5; fill: #e6effb; }
+svg.railroad-diagram .terminal rect { fill: #dff3e5; stroke: #407d5a; }
+svg.railroad-diagram a text { fill: #125cad; }
+svg.railroad-diagram a:hover text { text-decoration: underline; }
+svg.railroad-diagram text.comment { font: italic 12px monospace; }
+svg.railroad-diagram rect.group-box { fill: none; stroke-dasharray: 5 4; }
+
+/* ]]> */
+</style>
+</svg>

@@ -1,0 +1,93 @@
+<svg class="railroad-diagram" height="110" viewBox="0 0 412 110" width="412" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M362 31h0" />
+<g class="terminal">
+<path d="M50 31h0" />
+<path d="M78.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="50" y="20" />
+<text x="64.25" y="35">{</text>
+</g>
+<path d="M78.5 31h10" />
+<g class="choice">
+<path d="M88.5 31h0" />
+<path d="M323.5 31h0" />
+<path d="M88.5 31h20" />
+<g class="skip">
+<path d="M108.5 31h195" />
+</g>
+<path d="M303.5 31h20" />
+<path d="M88.5 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M108.5 51h0" />
+<path d="M303.5 51h0" />
+<path d="M108.5 51h10" />
+<g class="sequence">
+<path d="M118.5 51h0" />
+<path d="M293.5 51h0" />
+<g class="non-terminal">
+<path d="M118.5 51h0" />
+<path d="M215 51h0" />
+<rect height="22" width="96.5" x="118.5" y="40" />
+<a xlink:href="map-entry.svg"><text x="166.75" y="55">map-entry</text>
+</a>
+</g>
+<path d="M215 51h10" />
+<g class="choice">
+<path d="M225 51h0" />
+<path d="M293.5 51h0" />
+<path d="M225 51h20" />
+<g class="skip">
+<path d="M245 51h28.5" />
+</g>
+<path d="M273.5 51h20" />
+<path d="M225 51a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M245 71h0" />
+<path d="M273.5 71h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="245" y="60" />
+<text x="259.25" y="75">,</text>
+</g>
+<path d="M273.5 71a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M293.5 51h10" />
+<path d="M118.5 51a10 10 0 0 0 -10 10v19a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M118.5 90h175" />
+</g>
+<path d="M293.5 90a10 10 0 0 0 10 -10v-19a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M303.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M323.5 31h10" />
+<g class="terminal">
+<path d="M333.5 31h0" />
+<path d="M362 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="333.5" y="20" />
+<text x="347.75" y="35">}</text>
+</g>
+</g>
+<path d="M362 31h10" />
+<path class="end" d="M 372 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+<style>/* <![CDATA[ */
+
+svg.railroad-diagram { background: #ffffff; }
+svg.railroad-diagram path { stroke: #35465c; stroke-width: 2; fill: none; }
+svg.railroad-diagram text { font: 14px monospace; text-anchor: middle; white-space: pre; fill: #182e48; }
+svg.railroad-diagram rect { stroke: #436486; stroke-width: 1.5; fill: #e6effb; }
+svg.railroad-diagram .terminal rect { fill: #dff3e5; stroke: #407d5a; }
+svg.railroad-diagram a text { fill: #125cad; }
+svg.railroad-diagram a:hover text { text-decoration: underline; }
+svg.railroad-diagram text.comment { font: italic 12px monospace; }
+svg.railroad-diagram rect.group-box { fill: none; stroke-dasharray: 5 4; }
+
+/* ]]> */
+</style>
+</svg>

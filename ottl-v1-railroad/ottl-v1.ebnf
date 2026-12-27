@@ -1,0 +1,41 @@
+(* OTTL v1 baseline, Collector Contrib v0.164.0; see README.md. *)
+(* /regex/ denotes a lexical pattern; whitespace is ignored between tokens. *)
+
+statement = editor, [ "where", boolean-expression ] ;
+condition = boolean-expression ;
+editor = editor-name, "(", [ argument-list ], ")" ;
+converter = converter-name, "(", [ argument-list ], ")", { index } ;
+argument-list = argument, { ",", argument } ;
+argument = [ argument-name, "=" ], (value | function-reference) ;
+function-reference = converter-name ;
+value = (literal | path | converter | enum | list | map | math-expression) ;
+path = field, { ".", field } ;
+field = lowercase-identifier, { index } ;
+index = "[", (string | math-expression), "]" ;
+list = "[", [ value, { ",", value } ], "]" ;
+map = "{", { map-entry, [ "," ] }, "}" ;
+map-entry = string, ":", value ;
+literal = (string | number | boolean-literal | "nil" | bytes) ;
+boolean-expression = and-term, { "or", and-term } ;
+and-term = boolean-value, { "and", boolean-value } ;
+boolean-value = [ "not" ], (comparison | boolean-literal | converter | "(", boolean-expression, ")") ;
+comparison = value, comparison-operator, value ;
+comparison-operator = ("==" | "!=" | "<" | "<=" | ">" | ">=") ;
+math-expression = multiplicative-term, { add-sub-operator, multiplicative-term } ;
+multiplicative-term = math-value, { mul-div-operator, math-value } ;
+math-value = [ add-sub-operator ], (math-atom | "(", math-expression, ")") ;
+math-atom = (unsigned-number | path | converter) ;
+add-sub-operator = ("+" | "-") ;
+mul-div-operator = ("*" | "/") ;
+number = [ add-sub-operator ], unsigned-number ;
+unsigned-number = (integer | float) ;
+boolean-literal = ("true" | "false") ;
+editor-name = /[a-z][a-zA-Z0-9_]*/ ;
+converter-name = /[A-Z][a-zA-Z0-9_]*/ ;
+argument-name = /[a-z][a-zA-Z0-9_]*/ ;
+lowercase-identifier = /[a-z][a-z0-9_]*/ ;
+enum = /[A-Z][A-Z0-9_]*/ ;
+integer = /[0-9]+/ ;
+float = /([0-9]+\.[0-9]*|\.[0-9]+)([eE][+-]?[0-9]+)?/ ;
+string = /"(\\.|[^\\"])*"/ ;
+bytes = /0x([a-fA-F0-9]{2})+/ ;

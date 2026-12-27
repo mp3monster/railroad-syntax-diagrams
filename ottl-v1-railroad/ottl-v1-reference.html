@@ -1,0 +1,1699 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OTTL v1 railroad reference</title><style>
+* { box-sizing: border-box; } body { margin: 0; background: #f5f7fa; color: #183047;
+font: 16px/1.55 system-ui, sans-serif; } main { max-width: 1120px; margin: auto; padding: 32px 24px; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: .4em 0; } h2 { font-size: 1.3rem; margin: 0 0 .4em; }
+a { color: #125cad; } nav ul { columns: 3 220px; padding-left: 22px; }
+section { background: #fff; border: 1px solid #dce4ed; padding: 20px; border-radius: 8px; margin: 18px 0; }
+.diagram { overflow-x: auto; } .diagram svg { display: block; max-width: none; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; background: #edf2f7; padding: 12px; border-radius: 5px; }
+small { color: #526477; } .top { font-size: .8rem; float: right; } @media print { section { break-inside: avoid; } }
+
+svg.railroad-diagram { background: #ffffff; }
+svg.railroad-diagram path { stroke: #35465c; stroke-width: 2; fill: none; }
+svg.railroad-diagram text { font: 14px monospace; text-anchor: middle; white-space: pre; fill: #182e48; }
+svg.railroad-diagram rect { stroke: #436486; stroke-width: 1.5; fill: #e6effb; }
+svg.railroad-diagram .terminal rect { fill: #dff3e5; stroke: #407d5a; }
+svg.railroad-diagram a text { fill: #125cad; }
+svg.railroad-diagram a:hover text { text-decoration: underline; }
+svg.railroad-diagram text.comment { font: italic 12px monospace; }
+svg.railroad-diagram rect.group-box { fill: none; stroke-dasharray: 5 4; }
+</style></head><body><main><header><small>OpenTelemetry • stable v1 baseline • Collector Contrib v0.164.0</small><h1>OTTL syntax reference</h1><p>Follow the tracks from left to right. Rounded green boxes are literal tokens; blue boxes are rule references or lexical patterns. Click a linked rule to jump to its diagram. Optional branches bypass a token; loops repeat it.</p><p>This is a documentation grammar, not a validator. Function signatures, context fields, types, reserved tokens and runtime rules constrain actual statements. Experimental lambdas are excluded.</p><p>Sources: <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.164.0/pkg/ottl/grammar.go">tagged parser</a> · <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/v0.164.0/pkg/ottl/LANGUAGE.md">language reference</a> · <a href="https://github.com/tabatkins/railroad-diagrams">railroad-diagrams</a></p></header><nav id="contents"><h2>Productions</h2><ul><li><a href="#statement">statement</a></li><li><a href="#condition">condition</a></li><li><a href="#editor">editor</a></li><li><a href="#converter">converter</a></li><li><a href="#argument-list">argument-list</a></li><li><a href="#argument">argument</a></li><li><a href="#function-reference">function-reference</a></li><li><a href="#value">value</a></li><li><a href="#path">path</a></li><li><a href="#field">field</a></li><li><a href="#index">index</a></li><li><a href="#list">list</a></li><li><a href="#map">map</a></li><li><a href="#map-entry">map-entry</a></li><li><a href="#literal">literal</a></li><li><a href="#boolean-expression">boolean-expression</a></li><li><a href="#and-term">and-term</a></li><li><a href="#boolean-value">boolean-value</a></li><li><a href="#comparison">comparison</a></li><li><a href="#comparison-operator">comparison-operator</a></li><li><a href="#math-expression">math-expression</a></li><li><a href="#multiplicative-term">multiplicative-term</a></li><li><a href="#math-value">math-value</a></li><li><a href="#math-atom">math-atom</a></li><li><a href="#add-sub-operator">add-sub-operator</a></li><li><a href="#mul-div-operator">mul-div-operator</a></li><li><a href="#number">number</a></li><li><a href="#unsigned-number">unsigned-number</a></li><li><a href="#boolean-literal">boolean-literal</a></li><li><a href="#editor-name">editor-name</a></li><li><a href="#converter-name">converter-name</a></li><li><a href="#argument-name">argument-name</a></li><li><a href="#lowercase-identifier">lowercase-identifier</a></li><li><a href="#enum">enum</a></li><li><a href="#integer">integer</a></li><li><a href="#float">float</a></li><li><a href="#string">string</a></li><li><a href="#bytes">bytes</a></li></ul></nav><section id="statement"><a class="top" href="#contents">Contents</a><h2>statement</h2><p>One editor; the optional condition guards its execution. A converter alone is not a statement.</p><div class="diagram"><svg class="railroad-diagram" height="82" viewBox="0 0 476.5 82" width="476.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M426.5 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M121 31h0" />
+<rect height="22" width="71" x="50" y="20" />
+<a xlink:href="#editor"><text x="85.5" y="35">editor</text>
+</a>
+</g>
+<path d="M121 31h10" />
+<g class="choice">
+<path d="M131 31h0" />
+<path d="M426.5 31h0" />
+<path d="M131 31h20" />
+<g class="skip">
+<path d="M151 31h255.5" />
+</g>
+<path d="M406.5 31h20" />
+<path d="M131 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M151 51h0" />
+<path d="M406.5 51h0" />
+<g class="terminal">
+<path d="M151 51h0" />
+<path d="M213.5 51h0" />
+<rect height="22" rx="10" ry="10" width="62.5" x="151" y="40" />
+<text x="182.25" y="55">where</text>
+</g>
+<path d="M213.5 51h10" />
+<path d="M223.5 51h10" />
+<g class="non-terminal">
+<path d="M233.5 51h0" />
+<path d="M406.5 51h0" />
+<rect height="22" width="173" x="233.5" y="40" />
+<a xlink:href="#boolean-expression"><text x="320" y="55">boolean-expression</text>
+</a>
+</g>
+</g>
+<path d="M406.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M426.5 31h10" />
+<path class="end" d="M 436.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>statement = editor, [ &quot;where&quot;, boolean-expression ] ;</pre><pre>Diagram:
+  Seq:
+    N editor.svg: editor
+    Opt: skip
+      Seq:
+        T: where
+        N boolean-expression.svg: boolean-expression
+</pre></details></section><section id="condition"><a class="top" href="#contents">Contents</a><h2>condition</h2><p>A standalone boolean expression, without the where keyword.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 273 62" width="273">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M223 31h0" />
+<rect height="22" width="173" x="50" y="20" />
+<a xlink:href="#boolean-expression"><text x="136.5" y="35">boolean-expression</text>
+</a>
+</g>
+<path d="M223 31h10" />
+<path class="end" d="M 233 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>condition = boolean-expression ;</pre><pre>Diagram:
+  N boolean-expression.svg: boolean-expression
+</pre></details></section><section id="editor"><a class="top" href="#contents">Contents</a><h2>editor</h2><p>Names begin lowercase. Function-specific signatures constrain arguments. Editors cannot be indexed.</p><div class="diagram"><svg class="railroad-diagram" height="82" viewBox="0 0 481 82" width="481">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M431 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M163.5 31h0" />
+<rect height="22" width="113.5" x="50" y="20" />
+<a xlink:href="#editor-name"><text x="106.75" y="35">editor-name</text>
+</a>
+</g>
+<path d="M163.5 31h10" />
+<path d="M173.5 31h10" />
+<g class="terminal">
+<path d="M183.5 31h0" />
+<path d="M212 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="183.5" y="20" />
+<text x="197.75" y="35">(</text>
+</g>
+<path d="M212 31h10" />
+<g class="choice">
+<path d="M222 31h0" />
+<path d="M392.5 31h0" />
+<path d="M222 31h20" />
+<g class="skip">
+<path d="M242 31h130.5" />
+</g>
+<path d="M372.5 31h20" />
+<path d="M222 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M242 51h0" />
+<path d="M372.5 51h0" />
+<rect height="22" width="130.5" x="242" y="40" />
+<a xlink:href="#argument-list"><text x="307.25" y="55">argument-list</text>
+</a>
+</g>
+<path d="M372.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M392.5 31h10" />
+<g class="terminal">
+<path d="M402.5 31h0" />
+<path d="M431 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="402.5" y="20" />
+<text x="416.75" y="35">)</text>
+</g>
+</g>
+<path d="M431 31h10" />
+<path class="end" d="M 441 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>editor = editor-name, &quot;(&quot;, [ argument-list ], &quot;)&quot; ;</pre><pre>Diagram:
+  Seq:
+    N editor-name.svg: editor-name
+    T: (
+    Opt: skip
+      N argument-list.svg: argument-list
+    T: )
+</pre></details></section><section id="converter"><a class="top" href="#contents">Contents</a><h2>converter</h2><p>Names begin uppercase. Optional result indices must match the actual return type.</p><div class="diagram"><svg class="railroad-diagram" height="91" viewBox="0 0 639 91" width="639">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M589 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M189 31h0" />
+<rect height="22" width="139" x="50" y="20" />
+<a xlink:href="#converter-name"><text x="119.5" y="35">converter-name</text>
+</a>
+</g>
+<path d="M189 31h10" />
+<path d="M199 31h10" />
+<g class="terminal">
+<path d="M209 31h0" />
+<path d="M237.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="209" y="20" />
+<text x="223.25" y="35">(</text>
+</g>
+<path d="M237.5 31h10" />
+<g class="choice">
+<path d="M247.5 31h0" />
+<path d="M418 31h0" />
+<path d="M247.5 31h20" />
+<g class="skip">
+<path d="M267.5 31h130.5" />
+</g>
+<path d="M398 31h20" />
+<path d="M247.5 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M267.5 51h0" />
+<path d="M398 51h0" />
+<rect height="22" width="130.5" x="267.5" y="40" />
+<a xlink:href="#argument-list"><text x="332.75" y="55">argument-list</text>
+</a>
+</g>
+<path d="M398 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M418 31h10" />
+<g class="terminal">
+<path d="M428 31h0" />
+<path d="M456.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="428" y="20" />
+<text x="442.25" y="35">)</text>
+</g>
+<path d="M456.5 31h10" />
+<g class="choice">
+<path d="M466.5 31h0" />
+<path d="M589 31h0" />
+<path d="M466.5 31h20" />
+<g class="skip">
+<path d="M486.5 31h82.5" />
+</g>
+<path d="M569 31h20" />
+<path d="M466.5 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M486.5 51h0" />
+<path d="M569 51h0" />
+<path d="M486.5 51h10" />
+<g class="non-terminal">
+<path d="M496.5 51h0" />
+<path d="M559 51h0" />
+<rect height="22" width="62.5" x="496.5" y="40" />
+<a xlink:href="#index"><text x="527.75" y="55">index</text>
+</a>
+</g>
+<path d="M559 51h10" />
+<path d="M496.5 51a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M496.5 71h62.5" />
+</g>
+<path d="M559 71a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M569 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M589 31h10" />
+<path class="end" d="M 599 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>converter = converter-name, &quot;(&quot;, [ argument-list ], &quot;)&quot;, { index } ;</pre><pre>Diagram:
+  Seq:
+    N converter-name.svg: converter-name
+    T: (
+    Opt: skip
+      N argument-list.svg: argument-list
+    T: )
+    Star: skip
+      N index.svg: index
+</pre></details></section><section id="argument-list"><a class="top" href="#contents">Contents</a><h2>argument-list</h2><p>Positional arguments must precede named arguments. Required arguments, names, and types depend on the registered function.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 208 92" width="208">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M158 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M148 31h0" />
+<rect height="22" width="88" x="60" y="20" />
+<a xlink:href="#argument"><text x="104" y="35">argument</text>
+</a>
+</g>
+<path d="M148 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h29.75" />
+<path d="M118.25 61h29.75" />
+<rect height="22" rx="10" ry="10" width="28.5" x="89.75" y="50" />
+<text x="104" y="65">,</text>
+</g>
+<path d="M148 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M158 31h10" />
+<path class="end" d="M 168 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>argument-list = argument, { &quot;,&quot;, argument } ;</pre><pre>Diagram:
+  Plus:
+    N argument.svg: argument
+    T: ,
+</pre></details></section><section id="argument"><a class="top" href="#contents">Contents</a><h2>argument</h2><p>Argument names are normally snake_case. A bare converter name may be a function reference when the parameter type permits it.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 532 92" width="532">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M482 31h0" />
+<g class="choice">
+<path d="M50 31h0" />
+<path d="M269 31h0" />
+<path d="M50 31h20" />
+<g class="skip">
+<path d="M70 31h179" />
+</g>
+<path d="M249 31h20" />
+<path d="M50 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M70 51h0" />
+<path d="M249 51h0" />
+<g class="non-terminal">
+<path d="M70 51h0" />
+<path d="M200.5 51h0" />
+<rect height="22" width="130.5" x="70" y="40" />
+<a xlink:href="#argument-name"><text x="135.25" y="55">argument-name</text>
+</a>
+</g>
+<path d="M200.5 51h10" />
+<path d="M210.5 51h10" />
+<g class="terminal">
+<path d="M220.5 51h0" />
+<path d="M249 51h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="220.5" y="40" />
+<text x="234.75" y="55">=</text>
+</g>
+</g>
+<path d="M249 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M269 31h0" />
+<path d="M482 31h0" />
+<path d="M269 31h20" />
+<g class="non-terminal">
+<path d="M289 31h55.25" />
+<path d="M406.75 31h55.25" />
+<rect height="22" width="62.5" x="344.25" y="20" />
+<a xlink:href="#value"><text x="375.5" y="35">value</text>
+</a>
+</g>
+<path d="M462 31h20" />
+<path d="M269 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M289 61h0" />
+<path d="M462 61h0" />
+<rect height="22" width="173" x="289" y="50" />
+<a xlink:href="#function-reference"><text x="375.5" y="65">function-reference</text>
+</a>
+</g>
+<path d="M462 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M482 31h10" />
+<path class="end" d="M 492 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>argument = [ argument-name, &quot;=&quot; ], (value | function-reference) ;</pre><pre>Diagram:
+  Seq:
+    Opt: skip
+      Seq:
+        N argument-name.svg: argument-name
+        T: =
+    Or: 0
+      N value.svg: value
+      N function-reference.svg: function-reference
+</pre></details></section><section id="function-reference"><a class="top" href="#contents">Contents</a><h2>function-reference</h2><p>Bare uppercase-initial name, accepted for compatible function parameters. All-uppercase names overlap enum tokens.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 239 62" width="239">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M189 31h0" />
+<rect height="22" width="139" x="50" y="20" />
+<a xlink:href="#converter-name"><text x="119.5" y="35">converter-name</text>
+</a>
+</g>
+<path d="M189 31h10" />
+<path class="end" d="M 199 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>function-reference = converter-name ;</pre><pre>Diagram:
+  N converter-name.svg: converter-name
+</pre></details></section><section id="value"><a class="top" href="#contents">Contents</a><h2>value</h2><p>Alternatives intentionally overlap: arithmetic can contain a single atom, and a path, converter or number is also a value.</p><div class="diagram"><svg class="railroad-diagram" height="242" viewBox="0 0 267.5 242" width="267.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M227.5 31h0" />
+<path d="M40 31h20" />
+<g class="non-terminal">
+<path d="M60 31h34" />
+<path d="M173.5 31h34" />
+<rect height="22" width="79.5" x="94" y="20" />
+<a xlink:href="#literal"><text x="133.75" y="35">literal</text>
+</a>
+</g>
+<path d="M207.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h46.75" />
+<path d="M160.75 61h46.75" />
+<rect height="22" width="54" x="106.75" y="50" />
+<a xlink:href="#path"><text x="133.75" y="65">path</text>
+</a>
+</g>
+<path d="M207.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 91h25.5" />
+<path d="M182 91h25.5" />
+<rect height="22" width="96.5" x="85.5" y="80" />
+<a xlink:href="#converter"><text x="133.75" y="95">converter</text>
+</a>
+</g>
+<path d="M207.5 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 121h46.75" />
+<path d="M160.75 121h46.75" />
+<rect height="22" width="54" x="106.75" y="110" />
+<a xlink:href="#enum"><text x="133.75" y="125">enum</text>
+</a>
+</g>
+<path d="M207.5 121a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 151h46.75" />
+<path d="M160.75 151h46.75" />
+<rect height="22" width="54" x="106.75" y="140" />
+<a xlink:href="#list"><text x="133.75" y="155">list</text>
+</a>
+</g>
+<path d="M207.5 151a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v130a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 181h51" />
+<path d="M156.5 181h51" />
+<rect height="22" width="45.5" x="111" y="170" />
+<a xlink:href="#map"><text x="133.75" y="185">map</text>
+</a>
+</g>
+<path d="M207.5 181a10 10 0 0 0 10 -10v-130a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v160a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 211h0" />
+<path d="M207.5 211h0" />
+<rect height="22" width="147.5" x="60" y="200" />
+<a xlink:href="#math-expression"><text x="133.75" y="215">math-expression</text>
+</a>
+</g>
+<path d="M207.5 211a10 10 0 0 0 10 -10v-160a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 227.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>value = (literal | path | converter | enum | list | map | math-expression) ;</pre><pre>Diagram:
+  Or: 0
+    N literal.svg: literal
+    N path.svg: path
+    N converter.svg: converter
+    N enum.svg: enum
+    N list.svg: list
+    N map.svg: map
+    N math-expression.svg: math-expression
+</pre></details></section><section id="path"><a class="top" href="#contents">Contents</a><h2>path</h2><p>The first segment may select the telemetry context. The context implementation determines valid fields and traversal.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 182.5 92" width="182.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M132.5 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M122.5 31h0" />
+<rect height="22" width="62.5" x="60" y="20" />
+<a xlink:href="#field"><text x="91.25" y="35">field</text>
+</a>
+</g>
+<path d="M122.5 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h17" />
+<path d="M105.5 61h17" />
+<rect height="22" rx="10" ry="10" width="28.5" x="77" y="50" />
+<text x="91.25" y="65">.</text>
+</g>
+<path d="M122.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M132.5 31h10" />
+<path class="end" d="M 142.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>path = field, { &quot;.&quot;, field } ;</pre><pre>Diagram:
+  Plus:
+    N field.svg: field
+    T: .
+</pre></details></section><section id="field"><a class="top" href="#contents">Contents</a><h2>field</h2><p>Zero or more indexes follow a lowercase field name.</p><div class="diagram"><svg class="railroad-diagram" height="91" viewBox="0 0 422.5 91" width="422.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M372.5 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M240 31h0" />
+<rect height="22" width="190" x="50" y="20" />
+<a xlink:href="#lowercase-identifier"><text x="145" y="35">lowercase-identifier</text>
+</a>
+</g>
+<path d="M240 31h10" />
+<g class="choice">
+<path d="M250 31h0" />
+<path d="M372.5 31h0" />
+<path d="M250 31h20" />
+<g class="skip">
+<path d="M270 31h82.5" />
+</g>
+<path d="M352.5 31h20" />
+<path d="M250 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M270 51h0" />
+<path d="M352.5 51h0" />
+<path d="M270 51h10" />
+<g class="non-terminal">
+<path d="M280 51h0" />
+<path d="M342.5 51h0" />
+<rect height="22" width="62.5" x="280" y="40" />
+<a xlink:href="#index"><text x="311.25" y="55">index</text>
+</a>
+</g>
+<path d="M342.5 51h10" />
+<path d="M280 51a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M280 71h62.5" />
+</g>
+<path d="M342.5 71a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M352.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M372.5 31h10" />
+<path class="end" d="M 382.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>field = lowercase-identifier, { index } ;</pre><pre>Diagram:
+  Seq:
+    N lowercase-identifier.svg: lowercase-identifier
+    Star: skip
+      N index.svg: index
+</pre></details></section><section id="index"><a class="top" href="#contents">Contents</a><h2>index</h2><p>A string key or a numeric/dynamic expression. Index expressions must resolve to an appropriate string or integer.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 364.5 92" width="364.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M314.5 31h0" />
+<g class="terminal">
+<path d="M50 31h0" />
+<path d="M78.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="50" y="20" />
+<text x="64.25" y="35">[</text>
+</g>
+<path d="M78.5 31h10" />
+<g class="choice">
+<path d="M88.5 31h0" />
+<path d="M276 31h0" />
+<path d="M88.5 31h20" />
+<g class="non-terminal">
+<path d="M108.5 31h38.25" />
+<path d="M217.75 31h38.25" />
+<rect height="22" width="71" x="146.75" y="20" />
+<a xlink:href="#string"><text x="182.25" y="35">string</text>
+</a>
+</g>
+<path d="M256 31h20" />
+<path d="M88.5 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M108.5 61h0" />
+<path d="M256 61h0" />
+<rect height="22" width="147.5" x="108.5" y="50" />
+<a xlink:href="#math-expression"><text x="182.25" y="65">math-expression</text>
+</a>
+</g>
+<path d="M256 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path d="M276 31h10" />
+<g class="terminal">
+<path d="M286 31h0" />
+<path d="M314.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="286" y="20" />
+<text x="300.25" y="35">]</text>
+</g>
+</g>
+<path d="M314.5 31h10" />
+<path class="end" d="M 324.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>index = &quot;[&quot;, (string | math-expression), &quot;]&quot; ;</pre><pre>Diagram:
+  Seq:
+    T: [
+    Or: 0
+      N string.svg: string
+      N math-expression.svg: math-expression
+    T: ]
+</pre></details></section><section id="list"><a class="top" href="#contents">Contents</a><h2>list</h2><p>Empty lists are allowed; no trailing comma. A literal list cannot be indexed directly.</p><div class="diagram"><svg class="railroad-diagram" height="112" viewBox="0 0 299.5 112" width="299.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M249.5 31h0" />
+<g class="terminal">
+<path d="M50 31h0" />
+<path d="M78.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="50" y="20" />
+<text x="64.25" y="35">[</text>
+</g>
+<path d="M78.5 31h10" />
+<g class="choice">
+<path d="M88.5 31h0" />
+<path d="M211 31h0" />
+<path d="M88.5 31h20" />
+<g class="skip">
+<path d="M108.5 31h82.5" />
+</g>
+<path d="M191 31h20" />
+<path d="M88.5 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M108.5 51h0" />
+<path d="M191 51h0" />
+<path d="M108.5 51h10" />
+<g class="non-terminal">
+<path d="M118.5 51h0" />
+<path d="M181 51h0" />
+<rect height="22" width="62.5" x="118.5" y="40" />
+<a xlink:href="#value"><text x="149.75" y="55">value</text>
+</a>
+</g>
+<path d="M181 51h10" />
+<path d="M118.5 51a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M118.5 81h17" />
+<path d="M164 81h17" />
+<rect height="22" rx="10" ry="10" width="28.5" x="135.5" y="70" />
+<text x="149.75" y="85">,</text>
+</g>
+<path d="M181 81a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M191 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M211 31h10" />
+<g class="terminal">
+<path d="M221 31h0" />
+<path d="M249.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="221" y="20" />
+<text x="235.25" y="35">]</text>
+</g>
+</g>
+<path d="M249.5 31h10" />
+<path class="end" d="M 259.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>list = &quot;[&quot;, [ value, { &quot;,&quot;, value } ], &quot;]&quot; ;</pre><pre>Diagram:
+  Seq:
+    T: [
+    Opt: skip
+      Plus:
+        N value.svg: value
+        T: ,
+    T: ]
+</pre></details></section><section id="map"><a class="top" href="#contents">Contents</a><h2>map</h2><p>String keys only at this release. The parser permits optional separators and a trailing comma; use commas between entries in authored configurations.</p><div class="diagram"><svg class="railroad-diagram" height="110" viewBox="0 0 412 110" width="412">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M362 31h0" />
+<g class="terminal">
+<path d="M50 31h0" />
+<path d="M78.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="50" y="20" />
+<text x="64.25" y="35">{</text>
+</g>
+<path d="M78.5 31h10" />
+<g class="choice">
+<path d="M88.5 31h0" />
+<path d="M323.5 31h0" />
+<path d="M88.5 31h20" />
+<g class="skip">
+<path d="M108.5 31h195" />
+</g>
+<path d="M303.5 31h20" />
+<path d="M88.5 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M108.5 51h0" />
+<path d="M303.5 51h0" />
+<path d="M108.5 51h10" />
+<g class="sequence">
+<path d="M118.5 51h0" />
+<path d="M293.5 51h0" />
+<g class="non-terminal">
+<path d="M118.5 51h0" />
+<path d="M215 51h0" />
+<rect height="22" width="96.5" x="118.5" y="40" />
+<a xlink:href="#map-entry"><text x="166.75" y="55">map-entry</text>
+</a>
+</g>
+<path d="M215 51h10" />
+<g class="choice">
+<path d="M225 51h0" />
+<path d="M293.5 51h0" />
+<path d="M225 51h20" />
+<g class="skip">
+<path d="M245 51h28.5" />
+</g>
+<path d="M273.5 51h20" />
+<path d="M225 51a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M245 71h0" />
+<path d="M273.5 71h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="245" y="60" />
+<text x="259.25" y="75">,</text>
+</g>
+<path d="M273.5 71a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M293.5 51h10" />
+<path d="M118.5 51a10 10 0 0 0 -10 10v19a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M118.5 90h175" />
+</g>
+<path d="M293.5 90a10 10 0 0 0 10 -10v-19a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M303.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M323.5 31h10" />
+<g class="terminal">
+<path d="M333.5 31h0" />
+<path d="M362 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="333.5" y="20" />
+<text x="347.75" y="35">}</text>
+</g>
+</g>
+<path d="M362 31h10" />
+<path class="end" d="M 372 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>map = &quot;{&quot;, { map-entry, [ &quot;,&quot; ] }, &quot;}&quot; ;</pre><pre>Diagram:
+  Seq:
+    T: {
+    Star: skip
+      Seq:
+        N map-entry.svg: map-entry
+        Opt: skip
+          T: ,
+    T: }
+</pre></details></section><section id="map-entry"><a class="top" href="#contents">Contents</a><h2>map-entry</h2><p>When writing an OTTL map inside YAML, quote the surrounding statement to avoid YAML interpreting the colon.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 302 62" width="302">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M252 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M121 31h0" />
+<rect height="22" width="71" x="50" y="20" />
+<a xlink:href="#string"><text x="85.5" y="35">string</text>
+</a>
+</g>
+<path d="M121 31h10" />
+<path d="M131 31h10" />
+<g class="terminal">
+<path d="M141 31h0" />
+<path d="M169.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="141" y="20" />
+<text x="155.25" y="35">:</text>
+</g>
+<path d="M169.5 31h10" />
+<path d="M179.5 31h10" />
+<g class="non-terminal">
+<path d="M189.5 31h0" />
+<path d="M252 31h0" />
+<rect height="22" width="62.5" x="189.5" y="20" />
+<a xlink:href="#value"><text x="220.75" y="35">value</text>
+</a>
+</g>
+</g>
+<path d="M252 31h10" />
+<path class="end" d="M 262 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>map-entry = string, &quot;:&quot;, value ;</pre><pre>Diagram:
+  Seq:
+    N string.svg: string
+    T: :
+    N value.svg: value
+</pre></details></section><section id="literal"><a class="top" href="#contents">Contents</a><h2>literal</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="182" viewBox="0 0 267.5 182" width="267.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M227.5 31h0" />
+<path d="M40 31h20" />
+<g class="non-terminal">
+<path d="M60 31h38.25" />
+<path d="M169.25 31h38.25" />
+<rect height="22" width="71" x="98.25" y="20" />
+<a xlink:href="#string"><text x="133.75" y="35">string</text>
+</a>
+</g>
+<path d="M207.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h38.25" />
+<path d="M169.25 61h38.25" />
+<rect height="22" width="71" x="98.25" y="50" />
+<a xlink:href="#number"><text x="133.75" y="65">number</text>
+</a>
+</g>
+<path d="M207.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 91h0" />
+<path d="M207.5 91h0" />
+<rect height="22" width="147.5" x="60" y="80" />
+<a xlink:href="#boolean-literal"><text x="133.75" y="95">boolean-literal</text>
+</a>
+</g>
+<path d="M207.5 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 121h51" />
+<path d="M156.5 121h51" />
+<rect height="22" rx="10" ry="10" width="45.5" x="111" y="110" />
+<text x="133.75" y="125">nil</text>
+</g>
+<path d="M207.5 121a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 151h42.5" />
+<path d="M165 151h42.5" />
+<rect height="22" width="62.5" x="102.5" y="140" />
+<a xlink:href="#bytes"><text x="133.75" y="155">bytes</text>
+</a>
+</g>
+<path d="M207.5 151a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 227.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>literal = (string | number | boolean-literal | &quot;nil&quot; | bytes) ;</pre><pre>Diagram:
+  Or: 0
+    N string.svg: string
+    N number.svg: number
+    N boolean-literal.svg: boolean-literal
+    T: nil
+    N bytes.svg: bytes
+</pre></details></section><section id="boolean-expression"><a class="top" href="#contents">Contents</a><h2>boolean-expression</h2><p>OR has lower precedence than AND.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 208 92" width="208">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M158 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M148 31h0" />
+<rect height="22" width="88" x="60" y="20" />
+<a xlink:href="#and-term"><text x="104" y="35">and-term</text>
+</a>
+</g>
+<path d="M148 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h25.5" />
+<path d="M122.5 61h25.5" />
+<rect height="22" rx="10" ry="10" width="37" x="85.5" y="50" />
+<text x="104" y="65">or</text>
+</g>
+<path d="M148 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M158 31h10" />
+<path class="end" d="M 168 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>boolean-expression = and-term, { &quot;or&quot;, and-term } ;</pre><pre>Diagram:
+  Plus:
+    N and-term.svg: and-term
+    T: or
+</pre></details></section><section id="and-term"><a class="top" href="#contents">Contents</a><h2>and-term</h2><p>AND binds more tightly than OR.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 250.5 92" width="250.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M200.5 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M190.5 31h0" />
+<rect height="22" width="130.5" x="60" y="20" />
+<a xlink:href="#boolean-value"><text x="125.25" y="35">boolean-value</text>
+</a>
+</g>
+<path d="M190.5 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h42.5" />
+<path d="M148 61h42.5" />
+<rect height="22" rx="10" ry="10" width="45.5" x="102.5" y="50" />
+<text x="125.25" y="65">and</text>
+</g>
+<path d="M190.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M200.5 31h10" />
+<path class="end" d="M 210.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>and-term = boolean-value, { &quot;and&quot;, boolean-value } ;</pre><pre>Diagram:
+  Plus:
+    N boolean-value.svg: boolean-value
+    T: and
+</pre></details></section><section id="boolean-value"><a class="top" href="#contents">Contents</a><h2>boolean-value</h2><p>NOT binds most tightly. Parentheses override precedence. A standalone converter must return a boolean.</p><div class="diagram"><svg class="railroad-diagram" height="152" viewBox="0 0 495.5 152" width="495.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M445.5 31h0" />
+<g class="choice">
+<path d="M50 31h0" />
+<path d="M135.5 31h0" />
+<path d="M50 31h20" />
+<g class="skip">
+<path d="M70 31h45.5" />
+</g>
+<path d="M115.5 31h20" />
+<path d="M50 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M70 51h0" />
+<path d="M115.5 51h0" />
+<rect height="22" rx="10" ry="10" width="45.5" x="70" y="40" />
+<text x="92.75" y="55">not</text>
+</g>
+<path d="M115.5 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M135.5 31h0" />
+<path d="M445.5 31h0" />
+<path d="M135.5 31h20" />
+<g class="non-terminal">
+<path d="M155.5 31h82.5" />
+<path d="M343 31h82.5" />
+<rect height="22" width="105" x="238" y="20" />
+<a xlink:href="#comparison"><text x="290.5" y="35">comparison</text>
+</a>
+</g>
+<path d="M425.5 31h20" />
+<path d="M135.5 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M155.5 61h61.25" />
+<path d="M364.25 61h61.25" />
+<rect height="22" width="147.5" x="216.75" y="50" />
+<a xlink:href="#boolean-literal"><text x="290.5" y="65">boolean-literal</text>
+</a>
+</g>
+<path d="M425.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M135.5 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M155.5 91h86.75" />
+<path d="M338.75 91h86.75" />
+<rect height="22" width="96.5" x="242.25" y="80" />
+<a xlink:href="#converter"><text x="290.5" y="95">converter</text>
+</a>
+</g>
+<path d="M425.5 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M135.5 31a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M155.5 121h0" />
+<path d="M425.5 121h0" />
+<g class="terminal">
+<path d="M155.5 121h0" />
+<path d="M184 121h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="155.5" y="110" />
+<text x="169.75" y="125">(</text>
+</g>
+<path d="M184 121h10" />
+<path d="M194 121h10" />
+<g class="non-terminal">
+<path d="M204 121h0" />
+<path d="M377 121h0" />
+<rect height="22" width="173" x="204" y="110" />
+<a xlink:href="#boolean-expression"><text x="290.5" y="125">boolean-expression</text>
+</a>
+</g>
+<path d="M377 121h10" />
+<path d="M387 121h10" />
+<g class="terminal">
+<path d="M397 121h0" />
+<path d="M425.5 121h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="397" y="110" />
+<text x="411.25" y="125">)</text>
+</g>
+</g>
+<path d="M425.5 121a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M445.5 31h10" />
+<path class="end" d="M 455.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>boolean-value = [ &quot;not&quot; ], (comparison | boolean-literal | converter | &quot;(&quot;, boolean-expression, &quot;)&quot;) ;</pre><pre>Diagram:
+  Seq:
+    Opt: skip
+      T: not
+    Or: 0
+      N comparison.svg: comparison
+      N boolean-literal.svg: boolean-literal
+      N converter.svg: converter
+      Seq:
+        T: (
+        N boolean-expression.svg: boolean-expression
+        T: )
+</pre></details></section><section id="comparison"><a class="top" href="#contents">Contents</a><h2>comparison</h2><p>Operands must be comparable under OTTL&#x27;s runtime type rules.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 446.5 62" width="446.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M396.5 31h0" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M112.5 31h0" />
+<rect height="22" width="62.5" x="50" y="20" />
+<a xlink:href="#value"><text x="81.25" y="35">value</text>
+</a>
+</g>
+<path d="M112.5 31h10" />
+<path d="M122.5 31h10" />
+<g class="non-terminal">
+<path d="M132.5 31h0" />
+<path d="M314 31h0" />
+<rect height="22" width="181.5" x="132.5" y="20" />
+<a xlink:href="#comparison-operator"><text x="223.25" y="35">comparison-operator</text>
+</a>
+</g>
+<path d="M314 31h10" />
+<path d="M324 31h10" />
+<g class="non-terminal">
+<path d="M334 31h0" />
+<path d="M396.5 31h0" />
+<rect height="22" width="62.5" x="334" y="20" />
+<a xlink:href="#value"><text x="365.25" y="35">value</text>
+</a>
+</g>
+</g>
+<path d="M396.5 31h10" />
+<path class="end" d="M 406.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>comparison = value, comparison-operator, value ;</pre><pre>Diagram:
+  Seq:
+    N value.svg: value
+    N comparison-operator.svg: comparison-operator
+    N value.svg: value
+</pre></details></section><section id="comparison-operator"><a class="top" href="#contents">Contents</a><h2>comparison-operator</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="212" viewBox="0 0 157 212" width="157">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M117 31h0" />
+<path d="M40 31h20" />
+<g class="terminal">
+<path d="M60 31h0" />
+<path d="M97 31h0" />
+<rect height="22" rx="10" ry="10" width="37" x="60" y="20" />
+<text x="78.5" y="35">==</text>
+</g>
+<path d="M97 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h0" />
+<path d="M97 61h0" />
+<rect height="22" rx="10" ry="10" width="37" x="60" y="50" />
+<text x="78.5" y="65">!=</text>
+</g>
+<path d="M97 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 91h4.25" />
+<path d="M92.75 91h4.25" />
+<rect height="22" rx="10" ry="10" width="28.5" x="64.25" y="80" />
+<text x="78.5" y="95">&lt;</text>
+</g>
+<path d="M97 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 121h0" />
+<path d="M97 121h0" />
+<rect height="22" rx="10" ry="10" width="37" x="60" y="110" />
+<text x="78.5" y="125">&lt;=</text>
+</g>
+<path d="M97 121a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 151h4.25" />
+<path d="M92.75 151h4.25" />
+<rect height="22" rx="10" ry="10" width="28.5" x="64.25" y="140" />
+<text x="78.5" y="155">&gt;</text>
+</g>
+<path d="M97 151a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v130a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 181h0" />
+<path d="M97 181h0" />
+<rect height="22" rx="10" ry="10" width="37" x="60" y="170" />
+<text x="78.5" y="185">&gt;=</text>
+</g>
+<path d="M97 181a10 10 0 0 0 10 -10v-130a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 117 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>comparison-operator = (&quot;==&quot; | &quot;!=&quot; | &quot;&lt;&quot; | &quot;&lt;=&quot; | &quot;&gt;&quot; | &quot;&gt;=&quot;) ;</pre><pre>Diagram:
+  Or: 0
+    T: ==
+    T: !=
+    T: &lt;
+    T: &lt;=
+    T: &gt;
+    T: &gt;=
+</pre></details></section><section id="math-expression"><a class="top" href="#contents">Contents</a><h2>math-expression</h2><p>Addition and subtraction have lower precedence than multiplication and division. Same-precedence operations associate left to right.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 301.5 92" width="301.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M251.5 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M241.5 31h0" />
+<rect height="22" width="181.5" x="60" y="20" />
+<a xlink:href="#multiplicative-term"><text x="150.75" y="35">multiplicative-term</text>
+</a>
+</g>
+<path d="M241.5 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h12.75" />
+<path d="M228.75 61h12.75" />
+<rect height="22" width="156" x="72.75" y="50" />
+<a xlink:href="#add-sub-operator"><text x="150.75" y="65">add-sub-operator</text>
+</a>
+</g>
+<path d="M241.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M251.5 31h10" />
+<path class="end" d="M 261.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>math-expression = multiplicative-term, { add-sub-operator, multiplicative-term } ;</pre><pre>Diagram:
+  Plus:
+    N multiplicative-term.svg: multiplicative-term
+    N add-sub-operator.svg: add-sub-operator
+</pre></details></section><section id="multiplicative-term"><a class="top" href="#contents">Contents</a><h2>multiplicative-term</h2><p>Multiplication and division bind more tightly than addition and subtraction.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 276 92" width="276">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="one-or-more">
+<path d="M50 31h0" />
+<path d="M226 31h0" />
+<path d="M50 31h10" />
+<g class="non-terminal">
+<path d="M60 31h25.5" />
+<path d="M190.5 31h25.5" />
+<rect height="22" width="105" x="85.5" y="20" />
+<a xlink:href="#math-value"><text x="138" y="35">math-value</text>
+</a>
+</g>
+<path d="M216 31h10" />
+<path d="M60 31a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h0" />
+<path d="M216 61h0" />
+<rect height="22" width="156" x="60" y="50" />
+<a xlink:href="#mul-div-operator"><text x="138" y="65">mul-div-operator</text>
+</a>
+</g>
+<path d="M216 61a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M226 31h10" />
+<path class="end" d="M 236 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>multiplicative-term = math-value, { mul-div-operator, math-value } ;</pre><pre>Diagram:
+  Plus:
+    N math-value.svg: math-value
+    N mul-div-operator.svg: mul-div-operator
+</pre></details></section><section id="math-value"><a class="top" href="#contents">Contents</a><h2>math-value</h2><p>Unary plus/minus may appear before an atom or a parenthesized arithmetic expression.</p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 580.5 92" width="580.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M530.5 31h0" />
+<g class="choice">
+<path d="M50 31h0" />
+<path d="M246 31h0" />
+<path d="M50 31h20" />
+<g class="skip">
+<path d="M70 31h156" />
+</g>
+<path d="M226 31h20" />
+<path d="M50 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M70 51h0" />
+<path d="M226 51h0" />
+<rect height="22" width="156" x="70" y="40" />
+<a xlink:href="#add-sub-operator"><text x="148" y="55">add-sub-operator</text>
+</a>
+</g>
+<path d="M226 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M246 31h0" />
+<path d="M530.5 31h0" />
+<path d="M246 31h20" />
+<g class="non-terminal">
+<path d="M266 31h74" />
+<path d="M436.5 31h74" />
+<rect height="22" width="96.5" x="340" y="20" />
+<a xlink:href="#math-atom"><text x="388.25" y="35">math-atom</text>
+</a>
+</g>
+<path d="M510.5 31h20" />
+<path d="M246 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M266 61h0" />
+<path d="M510.5 61h0" />
+<g class="terminal">
+<path d="M266 61h0" />
+<path d="M294.5 61h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="266" y="50" />
+<text x="280.25" y="65">(</text>
+</g>
+<path d="M294.5 61h10" />
+<path d="M304.5 61h10" />
+<g class="non-terminal">
+<path d="M314.5 61h0" />
+<path d="M462 61h0" />
+<rect height="22" width="147.5" x="314.5" y="50" />
+<a xlink:href="#math-expression"><text x="388.25" y="65">math-expression</text>
+</a>
+</g>
+<path d="M462 61h10" />
+<path d="M472 61h10" />
+<g class="terminal">
+<path d="M482 61h0" />
+<path d="M510.5 61h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="482" y="50" />
+<text x="496.25" y="65">)</text>
+</g>
+</g>
+<path d="M510.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M530.5 31h10" />
+<path class="end" d="M 540.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>math-value = [ add-sub-operator ], (math-atom | &quot;(&quot;, math-expression, &quot;)&quot;) ;</pre><pre>Diagram:
+  Seq:
+    Opt: skip
+      N add-sub-operator.svg: add-sub-operator
+    Or: 0
+      N math-atom.svg: math-atom
+      Seq:
+        T: (
+        N math-expression.svg: math-expression
+        T: )
+</pre></details></section><section id="math-atom"><a class="top" href="#contents">Contents</a><h2>math-atom</h2><p>A path or converter used in arithmetic must resolve to a supported numeric, time or duration type.</p><div class="diagram"><svg class="railroad-diagram" height="122" viewBox="0 0 267.5 122" width="267.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M227.5 31h0" />
+<path d="M40 31h20" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M207.5 31h0" />
+<rect height="22" width="147.5" x="60" y="20" />
+<a xlink:href="#unsigned-number"><text x="133.75" y="35">unsigned-number</text>
+</a>
+</g>
+<path d="M207.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h46.75" />
+<path d="M160.75 61h46.75" />
+<rect height="22" width="54" x="106.75" y="50" />
+<a xlink:href="#path"><text x="133.75" y="65">path</text>
+</a>
+</g>
+<path d="M207.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 91h25.5" />
+<path d="M182 91h25.5" />
+<rect height="22" width="96.5" x="85.5" y="80" />
+<a xlink:href="#converter"><text x="133.75" y="95">converter</text>
+</a>
+</g>
+<path d="M207.5 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 227.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>math-atom = (unsigned-number | path | converter) ;</pre><pre>Diagram:
+  Or: 0
+    N unsigned-number.svg: unsigned-number
+    N path.svg: path
+    N converter.svg: converter
+</pre></details></section><section id="add-sub-operator"><a class="top" href="#contents">Contents</a><h2>add-sub-operator</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 148.5 92" width="148.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M108.5 31h0" />
+<path d="M40 31h20" />
+<g class="terminal">
+<path d="M60 31h0" />
+<path d="M88.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="60" y="20" />
+<text x="74.25" y="35">+</text>
+</g>
+<path d="M88.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h0" />
+<path d="M88.5 61h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="60" y="50" />
+<text x="74.25" y="65">-</text>
+</g>
+<path d="M88.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 108.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>add-sub-operator = (&quot;+&quot; | &quot;-&quot;) ;</pre><pre>Diagram:
+  Or: 0
+    T: +
+    T: -
+</pre></details></section><section id="mul-div-operator"><a class="top" href="#contents">Contents</a><h2>mul-div-operator</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 148.5 92" width="148.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M108.5 31h0" />
+<path d="M40 31h20" />
+<g class="terminal">
+<path d="M60 31h0" />
+<path d="M88.5 31h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="60" y="20" />
+<text x="74.25" y="35">*</text>
+</g>
+<path d="M88.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h0" />
+<path d="M88.5 61h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="60" y="50" />
+<text x="74.25" y="65">/</text>
+</g>
+<path d="M88.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 108.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>mul-div-operator = (&quot;*&quot; | &quot;/&quot;) ;</pre><pre>Diagram:
+  Or: 0
+    T: *
+    T: /
+</pre></details></section><section id="number"><a class="top" href="#contents">Contents</a><h2>number</h2><p>The sign is a separate operator token, not part of the integer/float lexer token.</p><div class="diagram"><svg class="railroad-diagram" height="82" viewBox="0 0 453.5 82" width="453.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="sequence">
+<path d="M50 31h0" />
+<path d="M403.5 31h0" />
+<g class="choice">
+<path d="M50 31h0" />
+<path d="M246 31h0" />
+<path d="M50 31h20" />
+<g class="skip">
+<path d="M70 31h156" />
+</g>
+<path d="M226 31h20" />
+<path d="M50 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M70 51h0" />
+<path d="M226 51h0" />
+<rect height="22" width="156" x="70" y="40" />
+<a xlink:href="#add-sub-operator"><text x="148" y="55">add-sub-operator</text>
+</a>
+</g>
+<path d="M226 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M246 31h10" />
+<g class="non-terminal">
+<path d="M256 31h0" />
+<path d="M403.5 31h0" />
+<rect height="22" width="147.5" x="256" y="20" />
+<a xlink:href="#unsigned-number"><text x="329.75" y="35">unsigned-number</text>
+</a>
+</g>
+</g>
+<path d="M403.5 31h10" />
+<path class="end" d="M 413.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>number = [ add-sub-operator ], unsigned-number ;</pre><pre>Diagram:
+  Seq:
+    Opt: skip
+      N add-sub-operator.svg: add-sub-operator
+    N unsigned-number.svg: unsigned-number
+</pre></details></section><section id="unsigned-number"><a class="top" href="#contents">Contents</a><h2>unsigned-number</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 199.5 92" width="199.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M159.5 31h0" />
+<path d="M40 31h20" />
+<g class="non-terminal">
+<path d="M60 31h0" />
+<path d="M139.5 31h0" />
+<rect height="22" width="79.5" x="60" y="20" />
+<a xlink:href="#integer"><text x="99.75" y="35">integer</text>
+</a>
+</g>
+<path d="M139.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M60 61h8.5" />
+<path d="M131 61h8.5" />
+<rect height="22" width="62.5" x="68.5" y="50" />
+<a xlink:href="#float"><text x="99.75" y="65">float</text>
+</a>
+</g>
+<path d="M139.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 159.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>unsigned-number = (integer | float) ;</pre><pre>Diagram:
+  Or: 0
+    N integer.svg: integer
+    N float.svg: float
+</pre></details></section><section id="boolean-literal"><a class="top" href="#contents">Contents</a><h2>boolean-literal</h2><p></p><div class="diagram"><svg class="railroad-diagram" height="92" viewBox="0 0 182.5 92" width="182.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h0" />
+<path d="M142.5 31h0" />
+<path d="M40 31h20" />
+<g class="terminal">
+<path d="M60 31h4.25" />
+<path d="M118.25 31h4.25" />
+<rect height="22" rx="10" ry="10" width="54" x="64.25" y="20" />
+<text x="91.25" y="35">true</text>
+</g>
+<path d="M122.5 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M60 61h0" />
+<path d="M122.5 61h0" />
+<rect height="22" rx="10" ry="10" width="62.5" x="60" y="50" />
+<text x="91.25" y="65">false</text>
+</g>
+<path d="M122.5 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 142.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>boolean-literal = (&quot;true&quot; | &quot;false&quot;) ;</pre><pre>Diagram:
+  Or: 0
+    T: true
+    T: false
+</pre></details></section><section id="editor-name"><a class="top" href="#contents">Contents</a><h2>editor-name</h2><p>Normal contiguous identifier spelling; reserved words and registered function names impose additional constraints.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 273 62" width="273">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M223 31h0" />
+<rect height="22" width="173" x="50" y="20" />
+<text x="136.5" y="35">[a-z][a-zA-Z0-9_]*</text>
+</g>
+<path d="M223 31h10" />
+<path class="end" d="M 233 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>editor-name = /[a-z][a-zA-Z0-9_]*/ ;</pre><pre>Diagram:
+  N: [a-z][a-zA-Z0-9_]*
+</pre></details></section><section id="converter-name"><a class="top" href="#contents">Contents</a><h2>converter-name</h2><p>Normal contiguous identifier spelling; the function must be registered.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 273 62" width="273">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M223 31h0" />
+<rect height="22" width="173" x="50" y="20" />
+<text x="136.5" y="35">[A-Z][a-zA-Z0-9_]*</text>
+</g>
+<path d="M223 31h10" />
+<path class="end" d="M 233 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>converter-name = /[A-Z][a-zA-Z0-9_]*/ ;</pre><pre>Diagram:
+  N: [A-Z][a-zA-Z0-9_]*
+</pre></details></section><section id="argument-name"><a class="top" href="#contents">Contents</a><h2>argument-name</h2><p>Lexer-level spelling; registered argument names use snake_case.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 273 62" width="273">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M223 31h0" />
+<rect height="22" width="173" x="50" y="20" />
+<text x="136.5" y="35">[a-z][a-zA-Z0-9_]*</text>
+</g>
+<path d="M223 31h10" />
+<path class="end" d="M 233 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>argument-name = /[a-z][a-zA-Z0-9_]*/ ;</pre><pre>Diagram:
+  N: [a-z][a-zA-Z0-9_]*
+</pre></details></section><section id="lowercase-identifier"><a class="top" href="#contents">Contents</a><h2>lowercase-identifier</h2><p>Reserved keywords are excluded by lexer priority; a context decides which names are accepted.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 247.5 62" width="247.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M197.5 31h0" />
+<rect height="22" width="147.5" x="50" y="20" />
+<text x="123.75" y="35">[a-z][a-z0-9_]*</text>
+</g>
+<path d="M197.5 31h10" />
+<path class="end" d="M 207.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>lowercase-identifier = /[a-z][a-z0-9_]*/ ;</pre><pre>Diagram:
+  N: [a-z][a-z0-9_]*
+</pre></details></section><section id="enum"><a class="top" href="#contents">Contents</a><h2>enum</h2><p>An uppercase symbol is resolved by the context&#x27;s enum parser; not all spelled symbols exist.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 247.5 62" width="247.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M197.5 31h0" />
+<rect height="22" width="147.5" x="50" y="20" />
+<text x="123.75" y="35">[A-Z][A-Z0-9_]*</text>
+</g>
+<path d="M197.5 31h10" />
+<path class="end" d="M 207.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>enum = /[A-Z][A-Z0-9_]*/ ;</pre><pre>Diagram:
+  N: [A-Z][A-Z0-9_]*
+</pre></details></section><section id="integer"><a class="top" href="#contents">Contents</a><h2>integer</h2><p>Unsigned decimal token; int64 range is a separate constraint.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 171 62" width="171">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M121 31h0" />
+<rect height="22" width="71" x="50" y="20" />
+<text x="85.5" y="35">[0-9]+</text>
+</g>
+<path d="M121 31h10" />
+<path class="end" d="M 131 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>integer = /[0-9]+/ ;</pre><pre>Diagram:
+  N: [0-9]+
+</pre></details></section><section id="float"><a class="top" href="#contents">Contents</a><h2>float</h2><p>Decimal-point token with an optional exponent; a bare integer with exponent is not this token.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 485.5 62" width="485.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M435.5 31h0" />
+<rect height="22" width="385.5" x="50" y="20" />
+<text x="242.75" y="35">([0-9]+\.[0-9]*|\.[0-9]+)([eE][+-]?[0-9]+)?</text>
+</g>
+<path d="M435.5 31h10" />
+<path class="end" d="M 445.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>float = /([0-9]+\.[0-9]*|\.[0-9]+)([eE][+-]?[0-9]+)?/ ;</pre><pre>Diagram:
+  N: ([0-9]+\.[0-9]*|\.[0-9]+)([eE][+-]?[0-9]+)?
+</pre></details></section><section id="string"><a class="top" href="#contents">Contents</a><h2>string</h2><p>Double-quoted token with backslash escapes. The parser additionally interprets and validates escapes.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 247.5 62" width="247.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M197.5 31h0" />
+<rect height="22" width="147.5" x="50" y="20" />
+<text x="123.75" y="35">"(\\.|[^\\"])*"</text>
+</g>
+<path d="M197.5 31h10" />
+<path class="end" d="M 207.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>string = /&quot;(\\.|[^\\&quot;])*&quot;/ ;</pre><pre>Diagram:
+  N: &quot;(\\.|[^\\&quot;])*&quot;
+</pre></details></section><section id="bytes"><a class="top" href="#contents">Contents</a><h2>bytes</h2><p>Lowercase 0x prefix followed by a nonempty, even-length hexadecimal sequence. Even length is enforced by the parser&#x27;s capture step.</p><div class="diagram"><svg class="railroad-diagram" height="62" viewBox="0 0 281.5 62" width="281.5">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 31h10" />
+<g class="non-terminal">
+<path d="M50 31h0" />
+<path d="M231.5 31h0" />
+<rect height="22" width="181.5" x="50" y="20" />
+<text x="140.75" y="35">0x([a-fA-F0-9]{2})+</text>
+</g>
+<path d="M231.5 31h10" />
+<path class="end" d="M 241.5 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</svg>
+</div><details><summary>EBNF and native DSL</summary><pre>bytes = /0x([a-fA-F0-9]{2})+/ ;</pre><pre>Diagram:
+  N: 0x([a-fA-F0-9]{2})+
+</pre></details></section></main></body></html>

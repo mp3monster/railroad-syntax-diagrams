@@ -1,0 +1,1589 @@
+<svg class="railroad-diagram" height="3594" viewBox="0 0 679 3594" width="679" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 45v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 55h0" />
+<path d="M639 55h0" />
+<path d="M40 55h20" />
+<g class="group">
+<path d="M60 55h81.25" />
+<path d="M537.75 55h81.25" />
+<rect class="group-box" height="58" rx="10" ry="10" width="396.5" x="141.25" y="36" />
+<g class="sequence">
+<path d="M141.25 55h10" />
+<path d="M527.75 55h10" />
+<g class="non-terminal">
+<path d="M151.25 55h0" />
+<path d="M222.25 55h0" />
+<rect height="22" width="71" x="151.25" y="44" />
+<text x="186.75" y="59">editor</text>
+</g>
+<path d="M222.25 55h10" />
+<g class="choice">
+<path d="M232.25 55h0" />
+<path d="M527.75 55h0" />
+<path d="M232.25 55h20" />
+<g class="skip">
+<path d="M252.25 55h255.5" />
+</g>
+<path d="M507.75 55h20" />
+<path d="M232.25 55a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M252.25 75h0" />
+<path d="M507.75 75h0" />
+<g class="terminal">
+<path d="M252.25 75h0" />
+<path d="M314.75 75h0" />
+<rect height="22" rx="10" ry="10" width="62.5" x="252.25" y="64" />
+<text x="283.5" y="79">where</text>
+</g>
+<path d="M314.75 75h10" />
+<path d="M324.75 75h10" />
+<g class="non-terminal">
+<path d="M334.75 75h0" />
+<path d="M507.75 75h0" />
+<rect height="22" width="173" x="334.75" y="64" />
+<text x="421.25" y="79">boolean-expression</text>
+</g>
+</g>
+<path d="M507.75 75a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M141.25 28h0" />
+<path d="M214.25 28h0" />
+<text class="comment" x="177.75" y="33">statement</text>
+</g>
+</g>
+<path d="M619 55h20" />
+<path d="M40 55a10 10 0 0 1 10 10v62a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 137h183" />
+<path d="M436 137h183" />
+<rect class="group-box" height="38" rx="10" ry="10" width="193" x="243" y="118" />
+<g class="non-terminal">
+<path d="M243 137h10" />
+<path d="M426 137h10" />
+<rect height="22" width="173" x="253" y="126" />
+<text x="339.5" y="141">boolean-expression</text>
+</g>
+<g class="comment">
+<path d="M243 110h0" />
+<path d="M316 110h0" />
+<text class="comment" x="279.5" y="115">condition</text>
+</g>
+</g>
+<path d="M619 137a10 10 0 0 0 10 -10v-62a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v124a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 199h79" />
+<path d="M540 199h79" />
+<rect class="group-box" height="58" rx="10" ry="10" width="401" x="139" y="180" />
+<g class="sequence">
+<path d="M139 199h10" />
+<path d="M530 199h10" />
+<g class="non-terminal">
+<path d="M149 199h0" />
+<path d="M262.5 199h0" />
+<rect height="22" width="113.5" x="149" y="188" />
+<text x="205.75" y="203">editor-name</text>
+</g>
+<path d="M262.5 199h10" />
+<path d="M272.5 199h10" />
+<g class="terminal">
+<path d="M282.5 199h0" />
+<path d="M311 199h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="282.5" y="188" />
+<text x="296.75" y="203">(</text>
+</g>
+<path d="M311 199h10" />
+<g class="choice">
+<path d="M321 199h0" />
+<path d="M491.5 199h0" />
+<path d="M321 199h20" />
+<g class="skip">
+<path d="M341 199h130.5" />
+</g>
+<path d="M471.5 199h20" />
+<path d="M321 199a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M341 219h0" />
+<path d="M471.5 219h0" />
+<rect height="22" width="130.5" x="341" y="208" />
+<text x="406.25" y="223">argument-list</text>
+</g>
+<path d="M471.5 219a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M491.5 199h10" />
+<g class="terminal">
+<path d="M501.5 199h0" />
+<path d="M530 199h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="501.5" y="188" />
+<text x="515.75" y="203">)</text>
+</g>
+</g>
+<g class="comment">
+<path d="M139 172h0" />
+<path d="M191 172h0" />
+<text class="comment" x="165" y="177">editor</text>
+</g>
+</g>
+<path d="M619 199a10 10 0 0 0 10 -10v-124a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v206a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 281h0" />
+<path d="M619 281h0" />
+<rect class="group-box" height="67" rx="10" ry="10" width="559" x="60" y="262" />
+<g class="sequence">
+<path d="M60 281h10" />
+<path d="M609 281h10" />
+<g class="non-terminal">
+<path d="M70 281h0" />
+<path d="M209 281h0" />
+<rect height="22" width="139" x="70" y="270" />
+<text x="139.5" y="285">converter-name</text>
+</g>
+<path d="M209 281h10" />
+<path d="M219 281h10" />
+<g class="terminal">
+<path d="M229 281h0" />
+<path d="M257.5 281h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="229" y="270" />
+<text x="243.25" y="285">(</text>
+</g>
+<path d="M257.5 281h10" />
+<g class="choice">
+<path d="M267.5 281h0" />
+<path d="M438 281h0" />
+<path d="M267.5 281h20" />
+<g class="skip">
+<path d="M287.5 281h130.5" />
+</g>
+<path d="M418 281h20" />
+<path d="M267.5 281a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M287.5 301h0" />
+<path d="M418 301h0" />
+<rect height="22" width="130.5" x="287.5" y="290" />
+<text x="352.75" y="305">argument-list</text>
+</g>
+<path d="M418 301a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M438 281h10" />
+<g class="terminal">
+<path d="M448 281h0" />
+<path d="M476.5 281h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="448" y="270" />
+<text x="462.25" y="285">)</text>
+</g>
+<path d="M476.5 281h10" />
+<g class="choice">
+<path d="M486.5 281h0" />
+<path d="M609 281h0" />
+<path d="M486.5 281h20" />
+<g class="skip">
+<path d="M506.5 281h82.5" />
+</g>
+<path d="M589 281h20" />
+<path d="M486.5 281a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M506.5 301h0" />
+<path d="M589 301h0" />
+<path d="M506.5 301h10" />
+<g class="non-terminal">
+<path d="M516.5 301h0" />
+<path d="M579 301h0" />
+<rect height="22" width="62.5" x="516.5" y="290" />
+<text x="547.75" y="305">index</text>
+</g>
+<path d="M579 301h10" />
+<path d="M516.5 301a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M516.5 321h62.5" />
+</g>
+<path d="M579 321a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M589 301a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M60 254h0" />
+<path d="M133 254h0" />
+<text class="comment" x="96.5" y="259">converter</text>
+</g>
+</g>
+<path d="M619 281a10 10 0 0 0 10 -10v-206a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v297a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 372h215.5" />
+<path d="M403.5 372h215.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="128" x="275.5" y="353" />
+<g class="one-or-more">
+<path d="M275.5 372h10" />
+<path d="M393.5 372h10" />
+<path d="M285.5 372h10" />
+<g class="non-terminal">
+<path d="M295.5 372h0" />
+<path d="M383.5 372h0" />
+<rect height="22" width="88" x="295.5" y="361" />
+<text x="339.5" y="376">argument</text>
+</g>
+<path d="M383.5 372h10" />
+<path d="M295.5 372a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M295.5 402h29.75" />
+<path d="M353.75 402h29.75" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="391" />
+<text x="339.5" y="406">,</text>
+</g>
+<path d="M383.5 402a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M275.5 345h0" />
+<path d="M376.5 345h0" />
+<text class="comment" x="326" y="350">argument-list</text>
+</g>
+</g>
+<path d="M619 372a10 10 0 0 0 10 -10v-297a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v389a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 464h53.5" />
+<path d="M565.5 464h53.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="452" x="113.5" y="445" />
+<g class="sequence">
+<path d="M113.5 464h10" />
+<path d="M555.5 464h10" />
+<g class="choice">
+<path d="M123.5 464h0" />
+<path d="M342.5 464h0" />
+<path d="M123.5 464h20" />
+<g class="skip">
+<path d="M143.5 464h179" />
+</g>
+<path d="M322.5 464h20" />
+<path d="M123.5 464a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M143.5 484h0" />
+<path d="M322.5 484h0" />
+<g class="non-terminal">
+<path d="M143.5 484h0" />
+<path d="M274 484h0" />
+<rect height="22" width="130.5" x="143.5" y="473" />
+<text x="208.75" y="488">argument-name</text>
+</g>
+<path d="M274 484h10" />
+<path d="M284 484h10" />
+<g class="terminal">
+<path d="M294 484h0" />
+<path d="M322.5 484h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="294" y="473" />
+<text x="308.25" y="488">=</text>
+</g>
+</g>
+<path d="M322.5 484a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M342.5 464h0" />
+<path d="M555.5 464h0" />
+<path d="M342.5 464h20" />
+<g class="non-terminal">
+<path d="M362.5 464h55.25" />
+<path d="M480.25 464h55.25" />
+<rect height="22" width="62.5" x="417.75" y="453" />
+<text x="449" y="468">value</text>
+</g>
+<path d="M535.5 464h20" />
+<path d="M342.5 464a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M362.5 494h0" />
+<path d="M535.5 494h0" />
+<rect height="22" width="173" x="362.5" y="483" />
+<text x="449" y="498">function-reference</text>
+</g>
+<path d="M535.5 494a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M113.5 437h0" />
+<path d="M179.5 437h0" />
+<text class="comment" x="146.5" y="442">argument</text>
+</g>
+</g>
+<path d="M619 464a10 10 0 0 0 10 -10v-389a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v481a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 556h200" />
+<path d="M419 556h200" />
+<rect class="group-box" height="38" rx="10" ry="10" width="159" x="260" y="537" />
+<g class="non-terminal">
+<path d="M260 556h10" />
+<path d="M409 556h10" />
+<rect height="22" width="139" x="270" y="545" />
+<text x="339.5" y="560">converter-name</text>
+</g>
+<g class="comment">
+<path d="M260 529h0" />
+<path d="M396 529h0" />
+<text class="comment" x="328" y="534">function-reference</text>
+</g>
+</g>
+<path d="M619 556a10 10 0 0 0 10 -10v-481a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v543a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 618h185.75" />
+<path d="M433.25 618h185.75" />
+<rect class="group-box" height="218" rx="10" ry="10" width="187.5" x="245.75" y="599" />
+<g class="choice">
+<path d="M245.75 618h0" />
+<path d="M433.25 618h0" />
+<path d="M245.75 618h20" />
+<g class="non-terminal">
+<path d="M265.75 618h34" />
+<path d="M379.25 618h34" />
+<rect height="22" width="79.5" x="299.75" y="607" />
+<text x="339.5" y="622">literal</text>
+</g>
+<path d="M413.25 618h20" />
+<path d="M245.75 618a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 648h46.75" />
+<path d="M366.5 648h46.75" />
+<rect height="22" width="54" x="312.5" y="637" />
+<text x="339.5" y="652">path</text>
+</g>
+<path d="M413.25 648a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M245.75 618a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 678h25.5" />
+<path d="M387.75 678h25.5" />
+<rect height="22" width="96.5" x="291.25" y="667" />
+<text x="339.5" y="682">converter</text>
+</g>
+<path d="M413.25 678a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M245.75 618a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 708h46.75" />
+<path d="M366.5 708h46.75" />
+<rect height="22" width="54" x="312.5" y="697" />
+<text x="339.5" y="712">enum</text>
+</g>
+<path d="M413.25 708a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M245.75 618a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 738h46.75" />
+<path d="M366.5 738h46.75" />
+<rect height="22" width="54" x="312.5" y="727" />
+<text x="339.5" y="742">list</text>
+</g>
+<path d="M413.25 738a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+<path d="M245.75 618a10 10 0 0 1 10 10v130a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 768h51" />
+<path d="M362.25 768h51" />
+<rect height="22" width="45.5" x="316.75" y="757" />
+<text x="339.5" y="772">map</text>
+</g>
+<path d="M413.25 768a10 10 0 0 0 10 -10v-130a10 10 0 0 1 10 -10" />
+<path d="M245.75 618a10 10 0 0 1 10 10v160a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 798h0" />
+<path d="M413.25 798h0" />
+<rect height="22" width="147.5" x="265.75" y="787" />
+<text x="339.5" y="802">math-expression</text>
+</g>
+<path d="M413.25 798a10 10 0 0 0 10 -10v-160a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M245.75 591h0" />
+<path d="M290.75 591h0" />
+<text class="comment" x="268.25" y="596">value</text>
+</g>
+</g>
+<path d="M619 618a10 10 0 0 0 10 -10v-543a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v785a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 860h228.25" />
+<path d="M390.75 860h228.25" />
+<rect class="group-box" height="68" rx="10" ry="10" width="102.5" x="288.25" y="841" />
+<g class="one-or-more">
+<path d="M288.25 860h10" />
+<path d="M380.75 860h10" />
+<path d="M298.25 860h10" />
+<g class="non-terminal">
+<path d="M308.25 860h0" />
+<path d="M370.75 860h0" />
+<rect height="22" width="62.5" x="308.25" y="849" />
+<text x="339.5" y="864">field</text>
+</g>
+<path d="M370.75 860h10" />
+<path d="M308.25 860a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M308.25 890h17" />
+<path d="M353.75 890h17" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="879" />
+<text x="339.5" y="894">.</text>
+</g>
+<path d="M370.75 890a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M288.25 833h0" />
+<path d="M326.25 833h0" />
+<text class="comment" x="307.25" y="838">path</text>
+</g>
+</g>
+<path d="M619 860a10 10 0 0 0 10 -10v-785a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v877a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 952h108.25" />
+<path d="M510.75 952h108.25" />
+<rect class="group-box" height="67" rx="10" ry="10" width="342.5" x="168.25" y="933" />
+<g class="sequence">
+<path d="M168.25 952h10" />
+<path d="M500.75 952h10" />
+<g class="non-terminal">
+<path d="M178.25 952h0" />
+<path d="M368.25 952h0" />
+<rect height="22" width="190" x="178.25" y="941" />
+<text x="273.25" y="956">lowercase-identifier</text>
+</g>
+<path d="M368.25 952h10" />
+<g class="choice">
+<path d="M378.25 952h0" />
+<path d="M500.75 952h0" />
+<path d="M378.25 952h20" />
+<g class="skip">
+<path d="M398.25 952h82.5" />
+</g>
+<path d="M480.75 952h20" />
+<path d="M378.25 952a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M398.25 972h0" />
+<path d="M480.75 972h0" />
+<path d="M398.25 972h10" />
+<g class="non-terminal">
+<path d="M408.25 972h0" />
+<path d="M470.75 972h0" />
+<rect height="22" width="62.5" x="408.25" y="961" />
+<text x="439.5" y="976">index</text>
+</g>
+<path d="M470.75 972h10" />
+<path d="M408.25 972a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M408.25 992h62.5" />
+</g>
+<path d="M470.75 992a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M480.75 972a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M168.25 925h0" />
+<path d="M213.25 925h0" />
+<text class="comment" x="190.75" y="930">field</text>
+</g>
+</g>
+<path d="M619 952a10 10 0 0 0 10 -10v-877a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v968a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1043h137.25" />
+<path d="M481.75 1043h137.25" />
+<rect class="group-box" height="68" rx="10" ry="10" width="284.5" x="197.25" y="1024" />
+<g class="sequence">
+<path d="M197.25 1043h10" />
+<path d="M471.75 1043h10" />
+<g class="terminal">
+<path d="M207.25 1043h0" />
+<path d="M235.75 1043h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="207.25" y="1032" />
+<text x="221.5" y="1047">[</text>
+</g>
+<path d="M235.75 1043h10" />
+<g class="choice">
+<path d="M245.75 1043h0" />
+<path d="M433.25 1043h0" />
+<path d="M245.75 1043h20" />
+<g class="non-terminal">
+<path d="M265.75 1043h38.25" />
+<path d="M375 1043h38.25" />
+<rect height="22" width="71" x="304" y="1032" />
+<text x="339.5" y="1047">string</text>
+</g>
+<path d="M413.25 1043h20" />
+<path d="M245.75 1043a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 1073h0" />
+<path d="M413.25 1073h0" />
+<rect height="22" width="147.5" x="265.75" y="1062" />
+<text x="339.5" y="1077">math-expression</text>
+</g>
+<path d="M413.25 1073a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<path d="M433.25 1043h10" />
+<g class="terminal">
+<path d="M443.25 1043h0" />
+<path d="M471.75 1043h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="443.25" y="1032" />
+<text x="457.5" y="1047">]</text>
+</g>
+</g>
+<g class="comment">
+<path d="M197.25 1016h0" />
+<path d="M242.25 1016h0" />
+<text class="comment" x="219.75" y="1021">index</text>
+</g>
+</g>
+<path d="M619 1043a10 10 0 0 0 10 -10v-968a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1060a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1135h169.75" />
+<path d="M449.25 1135h169.75" />
+<rect class="group-box" height="88" rx="10" ry="10" width="219.5" x="229.75" y="1116" />
+<g class="sequence">
+<path d="M229.75 1135h10" />
+<path d="M439.25 1135h10" />
+<g class="terminal">
+<path d="M239.75 1135h0" />
+<path d="M268.25 1135h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="239.75" y="1124" />
+<text x="254" y="1139">[</text>
+</g>
+<path d="M268.25 1135h10" />
+<g class="choice">
+<path d="M278.25 1135h0" />
+<path d="M400.75 1135h0" />
+<path d="M278.25 1135h20" />
+<g class="skip">
+<path d="M298.25 1135h82.5" />
+</g>
+<path d="M380.75 1135h20" />
+<path d="M278.25 1135a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M298.25 1155h0" />
+<path d="M380.75 1155h0" />
+<path d="M298.25 1155h10" />
+<g class="non-terminal">
+<path d="M308.25 1155h0" />
+<path d="M370.75 1155h0" />
+<rect height="22" width="62.5" x="308.25" y="1144" />
+<text x="339.5" y="1159">value</text>
+</g>
+<path d="M370.75 1155h10" />
+<path d="M308.25 1155a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M308.25 1185h17" />
+<path d="M353.75 1185h17" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="1174" />
+<text x="339.5" y="1189">,</text>
+</g>
+<path d="M370.75 1185a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M380.75 1155a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M400.75 1135h10" />
+<g class="terminal">
+<path d="M410.75 1135h0" />
+<path d="M439.25 1135h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="410.75" y="1124" />
+<text x="425" y="1139">]</text>
+</g>
+</g>
+<g class="comment">
+<path d="M229.75 1108h0" />
+<path d="M267.75 1108h0" />
+<text class="comment" x="248.75" y="1113">list</text>
+</g>
+</g>
+<path d="M619 1135a10 10 0 0 0 10 -10v-1060a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1172a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1247h113.5" />
+<path d="M505.5 1247h113.5" />
+<rect class="group-box" height="86" rx="10" ry="10" width="332" x="173.5" y="1228" />
+<g class="sequence">
+<path d="M173.5 1247h10" />
+<path d="M495.5 1247h10" />
+<g class="terminal">
+<path d="M183.5 1247h0" />
+<path d="M212 1247h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="183.5" y="1236" />
+<text x="197.75" y="1251">{</text>
+</g>
+<path d="M212 1247h10" />
+<g class="choice">
+<path d="M222 1247h0" />
+<path d="M457 1247h0" />
+<path d="M222 1247h20" />
+<g class="skip">
+<path d="M242 1247h195" />
+</g>
+<path d="M437 1247h20" />
+<path d="M222 1247a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="one-or-more">
+<path d="M242 1267h0" />
+<path d="M437 1267h0" />
+<path d="M242 1267h10" />
+<g class="sequence">
+<path d="M252 1267h0" />
+<path d="M427 1267h0" />
+<g class="non-terminal">
+<path d="M252 1267h0" />
+<path d="M348.5 1267h0" />
+<rect height="22" width="96.5" x="252" y="1256" />
+<text x="300.25" y="1271">map-entry</text>
+</g>
+<path d="M348.5 1267h10" />
+<g class="choice">
+<path d="M358.5 1267h0" />
+<path d="M427 1267h0" />
+<path d="M358.5 1267h20" />
+<g class="skip">
+<path d="M378.5 1267h28.5" />
+</g>
+<path d="M407 1267h20" />
+<path d="M358.5 1267a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M378.5 1287h0" />
+<path d="M407 1287h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="378.5" y="1276" />
+<text x="392.75" y="1291">,</text>
+</g>
+<path d="M407 1287a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M427 1267h10" />
+<path d="M252 1267a10 10 0 0 0 -10 10v19a10 10 0 0 0 10 10" />
+<g class="skip">
+<path d="M252 1306h175" />
+</g>
+<path d="M427 1306a10 10 0 0 0 10 -10v-19a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M437 1267a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M457 1247h10" />
+<g class="terminal">
+<path d="M467 1247h0" />
+<path d="M495.5 1247h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="467" y="1236" />
+<text x="481.25" y="1251">}</text>
+</g>
+</g>
+<g class="comment">
+<path d="M173.5 1220h0" />
+<path d="M204.5 1220h0" />
+<text class="comment" x="189" y="1225">map</text>
+</g>
+</g>
+<path d="M619 1247a10 10 0 0 0 10 -10v-1172a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1282a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1357h168.5" />
+<path d="M450.5 1357h168.5" />
+<rect class="group-box" height="38" rx="10" ry="10" width="222" x="228.5" y="1338" />
+<g class="sequence">
+<path d="M228.5 1357h10" />
+<path d="M440.5 1357h10" />
+<g class="non-terminal">
+<path d="M238.5 1357h0" />
+<path d="M309.5 1357h0" />
+<rect height="22" width="71" x="238.5" y="1346" />
+<text x="274" y="1361">string</text>
+</g>
+<path d="M309.5 1357h10" />
+<path d="M319.5 1357h10" />
+<g class="terminal">
+<path d="M329.5 1357h0" />
+<path d="M358 1357h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="329.5" y="1346" />
+<text x="343.75" y="1361">:</text>
+</g>
+<path d="M358 1357h10" />
+<path d="M368 1357h10" />
+<g class="non-terminal">
+<path d="M378 1357h0" />
+<path d="M440.5 1357h0" />
+<rect height="22" width="62.5" x="378" y="1346" />
+<text x="409.25" y="1361">value</text>
+</g>
+</g>
+<g class="comment">
+<path d="M228.5 1330h0" />
+<path d="M301.5 1330h0" />
+<text class="comment" x="265" y="1335">map-entry</text>
+</g>
+</g>
+<path d="M619 1357a10 10 0 0 0 10 -10v-1282a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1344a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1419h185.75" />
+<path d="M433.25 1419h185.75" />
+<rect class="group-box" height="158" rx="10" ry="10" width="187.5" x="245.75" y="1400" />
+<g class="choice">
+<path d="M245.75 1419h0" />
+<path d="M433.25 1419h0" />
+<path d="M245.75 1419h20" />
+<g class="non-terminal">
+<path d="M265.75 1419h38.25" />
+<path d="M375 1419h38.25" />
+<rect height="22" width="71" x="304" y="1408" />
+<text x="339.5" y="1423">string</text>
+</g>
+<path d="M413.25 1419h20" />
+<path d="M245.75 1419a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 1449h38.25" />
+<path d="M375 1449h38.25" />
+<rect height="22" width="71" x="304" y="1438" />
+<text x="339.5" y="1453">number</text>
+</g>
+<path d="M413.25 1449a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M245.75 1419a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 1479h0" />
+<path d="M413.25 1479h0" />
+<rect height="22" width="147.5" x="265.75" y="1468" />
+<text x="339.5" y="1483">boolean-literal</text>
+</g>
+<path d="M413.25 1479a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M245.75 1419a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M265.75 1509h51" />
+<path d="M362.25 1509h51" />
+<rect height="22" rx="10" ry="10" width="45.5" x="316.75" y="1498" />
+<text x="339.5" y="1513">nil</text>
+</g>
+<path d="M413.25 1509a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M245.75 1419a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 1539h42.5" />
+<path d="M370.75 1539h42.5" />
+<rect height="22" width="62.5" x="308.25" y="1528" />
+<text x="339.5" y="1543">bytes</text>
+</g>
+<path d="M413.25 1539a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M245.75 1392h0" />
+<path d="M304.75 1392h0" />
+<text class="comment" x="275.25" y="1397">literal</text>
+</g>
+</g>
+<path d="M619 1419a10 10 0 0 0 10 -10v-1344a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1526a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1601h211.5" />
+<path d="M407.5 1601h211.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="136" x="271.5" y="1582" />
+<g class="one-or-more">
+<path d="M271.5 1601h14" />
+<path d="M393.5 1601h14" />
+<path d="M285.5 1601h10" />
+<g class="non-terminal">
+<path d="M295.5 1601h0" />
+<path d="M383.5 1601h0" />
+<rect height="22" width="88" x="295.5" y="1590" />
+<text x="339.5" y="1605">and-term</text>
+</g>
+<path d="M383.5 1601h10" />
+<path d="M295.5 1601a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M295.5 1631h25.5" />
+<path d="M358 1631h25.5" />
+<rect height="22" rx="10" ry="10" width="37" x="321" y="1620" />
+<text x="339.5" y="1635">or</text>
+</g>
+<path d="M383.5 1631a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M271.5 1574h0" />
+<path d="M407.5 1574h0" />
+<text class="comment" x="339.5" y="1579">boolean-expression</text>
+</g>
+</g>
+<path d="M619 1601a10 10 0 0 0 10 -10v-1526a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1618a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1693h194.25" />
+<path d="M424.75 1693h194.25" />
+<rect class="group-box" height="68" rx="10" ry="10" width="170.5" x="254.25" y="1674" />
+<g class="one-or-more">
+<path d="M254.25 1693h10" />
+<path d="M414.75 1693h10" />
+<path d="M264.25 1693h10" />
+<g class="non-terminal">
+<path d="M274.25 1693h0" />
+<path d="M404.75 1693h0" />
+<rect height="22" width="130.5" x="274.25" y="1682" />
+<text x="339.5" y="1697">boolean-value</text>
+</g>
+<path d="M404.75 1693h10" />
+<path d="M274.25 1693a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M274.25 1723h42.5" />
+<path d="M362.25 1723h42.5" />
+<rect height="22" rx="10" ry="10" width="45.5" x="316.75" y="1712" />
+<text x="339.5" y="1727">and</text>
+</g>
+<path d="M404.75 1723a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M254.25 1666h0" />
+<path d="M320.25 1666h0" />
+<text class="comment" x="287.25" y="1671">and-term</text>
+</g>
+</g>
+<path d="M619 1693a10 10 0 0 0 10 -10v-1618a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1710a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1785h71.75" />
+<path d="M547.25 1785h71.75" />
+<rect class="group-box" height="128" rx="10" ry="10" width="415.5" x="131.75" y="1766" />
+<g class="sequence">
+<path d="M131.75 1785h10" />
+<path d="M537.25 1785h10" />
+<g class="choice">
+<path d="M141.75 1785h0" />
+<path d="M227.25 1785h0" />
+<path d="M141.75 1785h20" />
+<g class="skip">
+<path d="M161.75 1785h45.5" />
+</g>
+<path d="M207.25 1785h20" />
+<path d="M141.75 1785a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M161.75 1805h0" />
+<path d="M207.25 1805h0" />
+<rect height="22" rx="10" ry="10" width="45.5" x="161.75" y="1794" />
+<text x="184.5" y="1809">not</text>
+</g>
+<path d="M207.25 1805a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M227.25 1785h0" />
+<path d="M537.25 1785h0" />
+<path d="M227.25 1785h20" />
+<g class="non-terminal">
+<path d="M247.25 1785h82.5" />
+<path d="M434.75 1785h82.5" />
+<rect height="22" width="105" x="329.75" y="1774" />
+<text x="382.25" y="1789">comparison</text>
+</g>
+<path d="M517.25 1785h20" />
+<path d="M227.25 1785a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M247.25 1815h61.25" />
+<path d="M456 1815h61.25" />
+<rect height="22" width="147.5" x="308.5" y="1804" />
+<text x="382.25" y="1819">boolean-literal</text>
+</g>
+<path d="M517.25 1815a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M227.25 1785a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M247.25 1845h86.75" />
+<path d="M430.5 1845h86.75" />
+<rect height="22" width="96.5" x="334" y="1834" />
+<text x="382.25" y="1849">converter</text>
+</g>
+<path d="M517.25 1845a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M227.25 1785a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M247.25 1875h0" />
+<path d="M517.25 1875h0" />
+<g class="terminal">
+<path d="M247.25 1875h0" />
+<path d="M275.75 1875h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="247.25" y="1864" />
+<text x="261.5" y="1879">(</text>
+</g>
+<path d="M275.75 1875h10" />
+<path d="M285.75 1875h10" />
+<g class="non-terminal">
+<path d="M295.75 1875h0" />
+<path d="M468.75 1875h0" />
+<rect height="22" width="173" x="295.75" y="1864" />
+<text x="382.25" y="1879">boolean-expression</text>
+</g>
+<path d="M468.75 1875h10" />
+<path d="M478.75 1875h10" />
+<g class="terminal">
+<path d="M488.75 1875h0" />
+<path d="M517.25 1875h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="488.75" y="1864" />
+<text x="503" y="1879">)</text>
+</g>
+</g>
+<path d="M517.25 1875a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M131.75 1758h0" />
+<path d="M232.75 1758h0" />
+<text class="comment" x="182.25" y="1763">boolean-value</text>
+</g>
+</g>
+<path d="M619 1785a10 10 0 0 0 10 -10v-1710a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1862a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1937h96.25" />
+<path d="M522.75 1937h96.25" />
+<rect class="group-box" height="38" rx="10" ry="10" width="366.5" x="156.25" y="1918" />
+<g class="sequence">
+<path d="M156.25 1937h10" />
+<path d="M512.75 1937h10" />
+<g class="non-terminal">
+<path d="M166.25 1937h0" />
+<path d="M228.75 1937h0" />
+<rect height="22" width="62.5" x="166.25" y="1926" />
+<text x="197.5" y="1941">value</text>
+</g>
+<path d="M228.75 1937h10" />
+<path d="M238.75 1937h10" />
+<g class="non-terminal">
+<path d="M248.75 1937h0" />
+<path d="M430.25 1937h0" />
+<rect height="22" width="181.5" x="248.75" y="1926" />
+<text x="339.5" y="1941">comparison-operator</text>
+</g>
+<path d="M430.25 1937h10" />
+<path d="M440.25 1937h10" />
+<g class="non-terminal">
+<path d="M450.25 1937h0" />
+<path d="M512.75 1937h0" />
+<rect height="22" width="62.5" x="450.25" y="1926" />
+<text x="481.5" y="1941">value</text>
+</g>
+</g>
+<g class="comment">
+<path d="M156.25 1910h0" />
+<path d="M236.25 1910h0" />
+<text class="comment" x="196.25" y="1915">comparison</text>
+</g>
+</g>
+<path d="M619 1937a10 10 0 0 0 10 -10v-1862a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v1924a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 1999h208" />
+<path d="M411 1999h208" />
+<rect class="group-box" height="188" rx="10" ry="10" width="143" x="268" y="1980" />
+<g class="choice">
+<path d="M268 1999h33" />
+<path d="M378 1999h33" />
+<path d="M301 1999h20" />
+<g class="terminal">
+<path d="M321 1999h0" />
+<path d="M358 1999h0" />
+<rect height="22" rx="10" ry="10" width="37" x="321" y="1988" />
+<text x="339.5" y="2003">==</text>
+</g>
+<path d="M358 1999h20" />
+<path d="M301 1999a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M321 2029h0" />
+<path d="M358 2029h0" />
+<rect height="22" rx="10" ry="10" width="37" x="321" y="2018" />
+<text x="339.5" y="2033">!=</text>
+</g>
+<path d="M358 2029a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M301 1999a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M321 2059h4.25" />
+<path d="M353.75 2059h4.25" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2048" />
+<text x="339.5" y="2063">&lt;</text>
+</g>
+<path d="M358 2059a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+<path d="M301 1999a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M321 2089h0" />
+<path d="M358 2089h0" />
+<rect height="22" rx="10" ry="10" width="37" x="321" y="2078" />
+<text x="339.5" y="2093">&lt;=</text>
+</g>
+<path d="M358 2089a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10" />
+<path d="M301 1999a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M321 2119h4.25" />
+<path d="M353.75 2119h4.25" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2108" />
+<text x="339.5" y="2123">&gt;</text>
+</g>
+<path d="M358 2119a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+<path d="M301 1999a10 10 0 0 1 10 10v130a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M321 2149h0" />
+<path d="M358 2149h0" />
+<rect height="22" rx="10" ry="10" width="37" x="321" y="2138" />
+<text x="339.5" y="2153">&gt;=</text>
+</g>
+<path d="M358 2149a10 10 0 0 0 10 -10v-130a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M268 1972h0" />
+<path d="M411 1972h0" />
+<text class="comment" x="339.5" y="1977">comparison-operator</text>
+</g>
+</g>
+<path d="M619 1999a10 10 0 0 0 10 -10v-1924a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2136a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2211h168.75" />
+<path d="M450.25 2211h168.75" />
+<rect class="group-box" height="68" rx="10" ry="10" width="221.5" x="228.75" y="2192" />
+<g class="one-or-more">
+<path d="M228.75 2211h10" />
+<path d="M440.25 2211h10" />
+<path d="M238.75 2211h10" />
+<g class="non-terminal">
+<path d="M248.75 2211h0" />
+<path d="M430.25 2211h0" />
+<rect height="22" width="181.5" x="248.75" y="2200" />
+<text x="339.5" y="2215">multiplicative-term</text>
+</g>
+<path d="M430.25 2211h10" />
+<path d="M248.75 2211a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M248.75 2241h12.75" />
+<path d="M417.5 2241h12.75" />
+<rect height="22" width="156" x="261.5" y="2230" />
+<text x="339.5" y="2245">add-sub-operator</text>
+</g>
+<path d="M430.25 2241a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M228.75 2184h0" />
+<path d="M343.75 2184h0" />
+<text class="comment" x="286.25" y="2189">math-expression</text>
+</g>
+</g>
+<path d="M619 2211a10 10 0 0 0 10 -10v-2136a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2228a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2303h181.5" />
+<path d="M437.5 2303h181.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="196" x="241.5" y="2284" />
+<g class="one-or-more">
+<path d="M241.5 2303h10" />
+<path d="M427.5 2303h10" />
+<path d="M251.5 2303h10" />
+<g class="non-terminal">
+<path d="M261.5 2303h25.5" />
+<path d="M392 2303h25.5" />
+<rect height="22" width="105" x="287" y="2292" />
+<text x="339.5" y="2307">math-value</text>
+</g>
+<path d="M417.5 2303h10" />
+<path d="M261.5 2303a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M261.5 2333h0" />
+<path d="M417.5 2333h0" />
+<rect height="22" width="156" x="261.5" y="2322" />
+<text x="339.5" y="2337">mul-div-operator</text>
+</g>
+<path d="M417.5 2333a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10" />
+</g>
+<g class="comment">
+<path d="M241.5 2276h0" />
+<path d="M384.5 2276h0" />
+<text class="comment" x="313" y="2281">multiplicative-term</text>
+</g>
+</g>
+<path d="M619 2303a10 10 0 0 0 10 -10v-2228a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2320a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2395h29.25" />
+<path d="M589.75 2395h29.25" />
+<rect class="group-box" height="68" rx="10" ry="10" width="500.5" x="89.25" y="2376" />
+<g class="sequence">
+<path d="M89.25 2395h10" />
+<path d="M579.75 2395h10" />
+<g class="choice">
+<path d="M99.25 2395h0" />
+<path d="M295.25 2395h0" />
+<path d="M99.25 2395h20" />
+<g class="skip">
+<path d="M119.25 2395h156" />
+</g>
+<path d="M275.25 2395h20" />
+<path d="M99.25 2395a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M119.25 2415h0" />
+<path d="M275.25 2415h0" />
+<rect height="22" width="156" x="119.25" y="2404" />
+<text x="197.25" y="2419">add-sub-operator</text>
+</g>
+<path d="M275.25 2415a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M295.25 2395h0" />
+<path d="M579.75 2395h0" />
+<path d="M295.25 2395h20" />
+<g class="non-terminal">
+<path d="M315.25 2395h74" />
+<path d="M485.75 2395h74" />
+<rect height="22" width="96.5" x="389.25" y="2384" />
+<text x="437.5" y="2399">math-atom</text>
+</g>
+<path d="M559.75 2395h20" />
+<path d="M295.25 2395a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M315.25 2425h0" />
+<path d="M559.75 2425h0" />
+<g class="terminal">
+<path d="M315.25 2425h0" />
+<path d="M343.75 2425h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="315.25" y="2414" />
+<text x="329.5" y="2429">(</text>
+</g>
+<path d="M343.75 2425h10" />
+<path d="M353.75 2425h10" />
+<g class="non-terminal">
+<path d="M363.75 2425h0" />
+<path d="M511.25 2425h0" />
+<rect height="22" width="147.5" x="363.75" y="2414" />
+<text x="437.5" y="2429">math-expression</text>
+</g>
+<path d="M511.25 2425h10" />
+<path d="M521.25 2425h10" />
+<g class="terminal">
+<path d="M531.25 2425h0" />
+<path d="M559.75 2425h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="531.25" y="2414" />
+<text x="545.5" y="2429">)</text>
+</g>
+</g>
+<path d="M559.75 2425a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<g class="comment">
+<path d="M89.25 2368h0" />
+<path d="M169.25 2368h0" />
+<text class="comment" x="129.25" y="2373">math-value</text>
+</g>
+</g>
+<path d="M619 2395a10 10 0 0 0 10 -10v-2320a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2412a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2487h185.75" />
+<path d="M433.25 2487h185.75" />
+<rect class="group-box" height="98" rx="10" ry="10" width="187.5" x="245.75" y="2468" />
+<g class="choice">
+<path d="M245.75 2487h0" />
+<path d="M433.25 2487h0" />
+<path d="M245.75 2487h20" />
+<g class="non-terminal">
+<path d="M265.75 2487h0" />
+<path d="M413.25 2487h0" />
+<rect height="22" width="147.5" x="265.75" y="2476" />
+<text x="339.5" y="2491">unsigned-number</text>
+</g>
+<path d="M413.25 2487h20" />
+<path d="M245.75 2487a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 2517h46.75" />
+<path d="M366.5 2517h46.75" />
+<rect height="22" width="54" x="312.5" y="2506" />
+<text x="339.5" y="2521">path</text>
+</g>
+<path d="M413.25 2517a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+<path d="M245.75 2487a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M265.75 2547h25.5" />
+<path d="M387.75 2547h25.5" />
+<rect height="22" width="96.5" x="291.25" y="2536" />
+<text x="339.5" y="2551">converter</text>
+</g>
+<path d="M413.25 2547a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M245.75 2460h0" />
+<path d="M318.75 2460h0" />
+<text class="comment" x="282.25" y="2465">math-atom</text>
+</g>
+</g>
+<path d="M619 2487a10 10 0 0 0 10 -10v-2412a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2534a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2609h218.5" />
+<path d="M400.5 2609h218.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="122" x="278.5" y="2590" />
+<g class="choice">
+<path d="M278.5 2609h26.75" />
+<path d="M373.75 2609h26.75" />
+<path d="M305.25 2609h20" />
+<g class="terminal">
+<path d="M325.25 2609h0" />
+<path d="M353.75 2609h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2598" />
+<text x="339.5" y="2613">+</text>
+</g>
+<path d="M353.75 2609h20" />
+<path d="M305.25 2609a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M325.25 2639h0" />
+<path d="M353.75 2639h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2628" />
+<text x="339.5" y="2643">-</text>
+</g>
+<path d="M353.75 2639a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M278.5 2582h0" />
+<path d="M400.5 2582h0" />
+<text class="comment" x="339.5" y="2587">add-sub-operator</text>
+</g>
+</g>
+<path d="M619 2609a10 10 0 0 0 10 -10v-2534a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2626a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2701h218.5" />
+<path d="M400.5 2701h218.5" />
+<rect class="group-box" height="68" rx="10" ry="10" width="122" x="278.5" y="2682" />
+<g class="choice">
+<path d="M278.5 2701h26.75" />
+<path d="M373.75 2701h26.75" />
+<path d="M305.25 2701h20" />
+<g class="terminal">
+<path d="M325.25 2701h0" />
+<path d="M353.75 2701h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2690" />
+<text x="339.5" y="2705">*</text>
+</g>
+<path d="M353.75 2701h20" />
+<path d="M305.25 2701a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M325.25 2731h0" />
+<path d="M353.75 2731h0" />
+<rect height="22" rx="10" ry="10" width="28.5" x="325.25" y="2720" />
+<text x="339.5" y="2735">/</text>
+</g>
+<path d="M353.75 2731a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M278.5 2674h0" />
+<path d="M400.5 2674h0" />
+<text class="comment" x="339.5" y="2679">mul-div-operator</text>
+</g>
+</g>
+<path d="M619 2701a10 10 0 0 0 10 -10v-2626a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2718a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2793h92.75" />
+<path d="M526.25 2793h92.75" />
+<rect class="group-box" height="58" rx="10" ry="10" width="373.5" x="152.75" y="2774" />
+<g class="sequence">
+<path d="M152.75 2793h10" />
+<path d="M516.25 2793h10" />
+<g class="choice">
+<path d="M162.75 2793h0" />
+<path d="M358.75 2793h0" />
+<path d="M162.75 2793h20" />
+<g class="skip">
+<path d="M182.75 2793h156" />
+</g>
+<path d="M338.75 2793h20" />
+<path d="M162.75 2793a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M182.75 2813h0" />
+<path d="M338.75 2813h0" />
+<rect height="22" width="156" x="182.75" y="2802" />
+<text x="260.75" y="2817">add-sub-operator</text>
+</g>
+<path d="M338.75 2813a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+</g>
+<path d="M358.75 2793h10" />
+<g class="non-terminal">
+<path d="M368.75 2793h0" />
+<path d="M516.25 2793h0" />
+<rect height="22" width="147.5" x="368.75" y="2782" />
+<text x="442.5" y="2797">unsigned-number</text>
+</g>
+</g>
+<g class="comment">
+<path d="M152.75 2766h0" />
+<path d="M204.75 2766h0" />
+<text class="comment" x="178.75" y="2771">number</text>
+</g>
+</g>
+<path d="M619 2793a10 10 0 0 0 10 -10v-2718a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2800a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2875h219.75" />
+<path d="M399.25 2875h219.75" />
+<rect class="group-box" height="68" rx="10" ry="10" width="119.5" x="279.75" y="2856" />
+<g class="choice">
+<path d="M279.75 2875h0" />
+<path d="M399.25 2875h0" />
+<path d="M279.75 2875h20" />
+<g class="non-terminal">
+<path d="M299.75 2875h0" />
+<path d="M379.25 2875h0" />
+<rect height="22" width="79.5" x="299.75" y="2864" />
+<text x="339.5" y="2879">integer</text>
+</g>
+<path d="M379.25 2875h20" />
+<path d="M279.75 2875a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M299.75 2905h8.5" />
+<path d="M370.75 2905h8.5" />
+<rect height="22" width="62.5" x="308.25" y="2894" />
+<text x="339.5" y="2909">float</text>
+</g>
+<path d="M379.25 2905a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M279.75 2848h0" />
+<path d="M394.75 2848h0" />
+<text class="comment" x="337.25" y="2853">unsigned-number</text>
+</g>
+</g>
+<path d="M619 2875a10 10 0 0 0 10 -10v-2800a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2892a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 2967h222" />
+<path d="M397 2967h222" />
+<rect class="group-box" height="68" rx="10" ry="10" width="115" x="282" y="2948" />
+<g class="choice">
+<path d="M282 2967h6.25" />
+<path d="M390.75 2967h6.25" />
+<path d="M288.25 2967h20" />
+<g class="terminal">
+<path d="M308.25 2967h4.25" />
+<path d="M366.5 2967h4.25" />
+<rect height="22" rx="10" ry="10" width="54" x="312.5" y="2956" />
+<text x="339.5" y="2971">true</text>
+</g>
+<path d="M370.75 2967h20" />
+<path d="M288.25 2967a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M308.25 2997h0" />
+<path d="M370.75 2997h0" />
+<rect height="22" rx="10" ry="10" width="62.5" x="308.25" y="2986" />
+<text x="339.5" y="3001">false</text>
+</g>
+<path d="M370.75 2997a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10" />
+</g>
+<g class="comment">
+<path d="M282 2940h0" />
+<path d="M397 2940h0" />
+<text class="comment" x="339.5" y="2945">boolean-literal</text>
+</g>
+</g>
+<path d="M619 2967a10 10 0 0 0 10 -10v-2892a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v2984a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3059h183" />
+<path d="M436 3059h183" />
+<rect class="group-box" height="38" rx="10" ry="10" width="193" x="243" y="3040" />
+<g class="non-terminal">
+<path d="M243 3059h10" />
+<path d="M426 3059h10" />
+<rect height="22" width="173" x="253" y="3048" />
+<text x="339.5" y="3063">[a-z][a-zA-Z0-9_]*</text>
+</g>
+<g class="comment">
+<path d="M243 3032h0" />
+<path d="M330 3032h0" />
+<text class="comment" x="286.5" y="3037">editor-name</text>
+</g>
+</g>
+<path d="M619 3059a10 10 0 0 0 10 -10v-2984a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3046a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3121h183" />
+<path d="M436 3121h183" />
+<rect class="group-box" height="38" rx="10" ry="10" width="193" x="243" y="3102" />
+<g class="non-terminal">
+<path d="M243 3121h10" />
+<path d="M426 3121h10" />
+<rect height="22" width="173" x="253" y="3110" />
+<text x="339.5" y="3125">[A-Z][a-zA-Z0-9_]*</text>
+</g>
+<g class="comment">
+<path d="M243 3094h0" />
+<path d="M351 3094h0" />
+<text class="comment" x="297" y="3099">converter-name</text>
+</g>
+</g>
+<path d="M619 3121a10 10 0 0 0 10 -10v-3046a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3108a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3183h183" />
+<path d="M436 3183h183" />
+<rect class="group-box" height="38" rx="10" ry="10" width="193" x="243" y="3164" />
+<g class="non-terminal">
+<path d="M243 3183h10" />
+<path d="M426 3183h10" />
+<rect height="22" width="173" x="253" y="3172" />
+<text x="339.5" y="3187">[a-z][a-zA-Z0-9_]*</text>
+</g>
+<g class="comment">
+<path d="M243 3156h0" />
+<path d="M344 3156h0" />
+<text class="comment" x="293.5" y="3161">argument-name</text>
+</g>
+</g>
+<path d="M619 3183a10 10 0 0 0 10 -10v-3108a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3170a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3245h195.75" />
+<path d="M423.25 3245h195.75" />
+<rect class="group-box" height="38" rx="10" ry="10" width="167.5" x="255.75" y="3226" />
+<g class="non-terminal">
+<path d="M255.75 3245h10" />
+<path d="M413.25 3245h10" />
+<rect height="22" width="147.5" x="265.75" y="3234" />
+<text x="339.5" y="3249">[a-z][a-z0-9_]*</text>
+</g>
+<g class="comment">
+<path d="M255.75 3218h0" />
+<path d="M405.75 3218h0" />
+<text class="comment" x="330.75" y="3223">lowercase-identifier</text>
+</g>
+</g>
+<path d="M619 3245a10 10 0 0 0 10 -10v-3170a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3232a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3307h195.75" />
+<path d="M423.25 3307h195.75" />
+<rect class="group-box" height="38" rx="10" ry="10" width="167.5" x="255.75" y="3288" />
+<g class="non-terminal">
+<path d="M255.75 3307h10" />
+<path d="M413.25 3307h10" />
+<rect height="22" width="147.5" x="265.75" y="3296" />
+<text x="339.5" y="3311">[A-Z][A-Z0-9_]*</text>
+</g>
+<g class="comment">
+<path d="M255.75 3280h0" />
+<path d="M293.75 3280h0" />
+<text class="comment" x="274.75" y="3285">enum</text>
+</g>
+</g>
+<path d="M619 3307a10 10 0 0 0 10 -10v-3232a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3294a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3369h234" />
+<path d="M385 3369h234" />
+<rect class="group-box" height="38" rx="10" ry="10" width="91" x="294" y="3350" />
+<g class="non-terminal">
+<path d="M294 3369h10" />
+<path d="M375 3369h10" />
+<rect height="22" width="71" x="304" y="3358" />
+<text x="339.5" y="3373">[0-9]+</text>
+</g>
+<g class="comment">
+<path d="M294 3342h0" />
+<path d="M353 3342h0" />
+<text class="comment" x="323.5" y="3347">integer</text>
+</g>
+</g>
+<path d="M619 3369a10 10 0 0 0 10 -10v-3294a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3356a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3431h76.75" />
+<path d="M542.25 3431h76.75" />
+<rect class="group-box" height="38" rx="10" ry="10" width="405.5" x="136.75" y="3412" />
+<g class="non-terminal">
+<path d="M136.75 3431h10" />
+<path d="M532.25 3431h10" />
+<rect height="22" width="385.5" x="146.75" y="3420" />
+<text x="339.5" y="3435">([0-9]+\.[0-9]*|\.[0-9]+)([eE][+-]?[0-9]+)?</text>
+</g>
+<g class="comment">
+<path d="M136.75 3404h0" />
+<path d="M181.75 3404h0" />
+<text class="comment" x="159.25" y="3409">float</text>
+</g>
+</g>
+<path d="M619 3431a10 10 0 0 0 10 -10v-3356a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3418a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3493h195.75" />
+<path d="M423.25 3493h195.75" />
+<rect class="group-box" height="38" rx="10" ry="10" width="167.5" x="255.75" y="3474" />
+<g class="non-terminal">
+<path d="M255.75 3493h10" />
+<path d="M413.25 3493h10" />
+<rect height="22" width="147.5" x="265.75" y="3482" />
+<text x="339.5" y="3497">"(\\.|[^\\"])*"</text>
+</g>
+<g class="comment">
+<path d="M255.75 3466h0" />
+<path d="M307.75 3466h0" />
+<text class="comment" x="281.75" y="3471">string</text>
+</g>
+</g>
+<path d="M619 3493a10 10 0 0 0 10 -10v-3418a10 10 0 0 1 10 -10" />
+<path d="M40 55a10 10 0 0 1 10 10v3480a10 10 0 0 0 10 10" />
+<g class="group">
+<path d="M60 3555h178.75" />
+<path d="M440.25 3555h178.75" />
+<rect class="group-box" height="38" rx="10" ry="10" width="201.5" x="238.75" y="3536" />
+<g class="non-terminal">
+<path d="M238.75 3555h10" />
+<path d="M430.25 3555h10" />
+<rect height="22" width="181.5" x="248.75" y="3544" />
+<text x="339.5" y="3559">0x([a-fA-F0-9]{2})+</text>
+</g>
+<g class="comment">
+<path d="M238.75 3528h0" />
+<path d="M283.75 3528h0" />
+<text class="comment" x="261.25" y="3533">bytes</text>
+</g>
+</g>
+<path d="M619 3555a10 10 0 0 0 10 -10v-3480a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 639 55 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+<style>/* <![CDATA[ */
+svg.railroad-diagram {
+	background-color: hsl(30,20%,95%);
+}
+svg.railroad-diagram path {
+	stroke-width: 3;
+	stroke: black;
+	fill: rgba(0,0,0,0);
+}
+svg.railroad-diagram text {
+	font: bold 14px monospace;
+	text-anchor: middle;
+	white-space: pre;
+}
+svg.railroad-diagram text.diagram-text {
+	font-size: 12px;
+}
+svg.railroad-diagram text.diagram-arrow {
+	font-size: 16px;
+}
+svg.railroad-diagram text.label {
+	text-anchor: start;
+}
+svg.railroad-diagram text.comment {
+	font: italic 12px monospace;
+}
+svg.railroad-diagram g.non-terminal text {
+	/*font-style: italic;*/
+}
+svg.railroad-diagram rect {
+	stroke-width: 3;
+	stroke: black;
+	fill: hsl(120,100%,90%);
+}
+svg.railroad-diagram rect.group-box {
+	stroke: gray;
+	stroke-dasharray: 10 5;
+	fill: none;
+}
+svg.railroad-diagram path.diagram-text {
+	stroke-width: 3;
+	stroke: black;
+	fill: white;
+	cursor: help;
+}
+svg.railroad-diagram g.diagram-text:hover path.diagram-text {
+	fill: #eee;
+}
+
+/* ]]> */
+</style>
+</svg>
